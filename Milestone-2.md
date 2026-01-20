@@ -70,8 +70,8 @@ Will you piece together the evidence and expose the truth? Or will you take your
 |------|------|------------------|
 | Lead Programmer | Haasya S. | Technical leadership, architecture decisions, code review, Git workflow management |
 | Producer / Programmer | Dylan D. | Project management, timeline coordination, milestone tracking |
-| Lead Artist / Co-Producer** | Sofia S. | Visual asset creation, art direction, production support |
-| Lead Designer / / Programmer | Caleb C. | Game mechanics design, system design, level design |
+| Lead Artist / Co-Producer | Sofia S. | Visual asset creation, art direction, production support |
+| Lead Designer / Programmer | Caleb C. | Game mechanics design, system design, level design |
 | Lead Audio Engineer | Luke R. | Sound effects, music composition, audio implementation |
 | Lead Writer | Daniel D. | Narrative design, dialogue writing, story documentation |
 
@@ -171,6 +171,61 @@ A space cruise liner in perpetual orbit, experiencing 16 sunrises and 16 sunsets
 
 ## Gameplay Mechanics
 
+### Daily Routine Loop
+
+`Morning:`
+1. Wake up in personal quarters
+2. Morning conversation with Albert
+3. Take daily food supplement (emotional suppressant)
+4. Receive task assignments from DOLOS-XIII
+
+`Daytime:`
+5. Complete mechanic tasks throughout the ship
+6. Optional: Explore accessible areas
+
+`Evening:`
+7. Return to quarters (optional)
+8. Evening conversation with Albert
+9. Sleep to restart cycle
+
+### Core Mechanics
+
+#### Task Completion (Among Us-inspired)
+* Various mechanic mini-games assigned daily by ship AI
+* Tasks include repairs, diagnostics, maintenance checks
+* Completion affects AI's trust level
+
+#### Puzzle Solving
+* Technical puzzles to access restricted information
+* Environmental puzzles to bypass physical barriers
+* Logic puzzles hidden in ship documentation
+
+#### Investigation & Clue Gathering
+* Hidden Evidence:
+  * Sticky notes from former mechanics
+  * Annotated ship manuals
+  * Maintenance log warnings
+  * Scattered personal items
+* Awareness Mechanic: Skipping supplement reveals previously invisible details
+
+#### Choice & Consequence System
+* Conversation choices with Albert affect relationship
+* Task completion/avoidance affects DOLOS-XIII's behavior
+* Exploration choices determine story progression
+* Final choice determines ending
+
+### Progression Systems
+
+Awareness Levels:
+* Supplement compliance = Limited awareness
+* Skipped doses = Enhanced perception, emotional clarity
+* Full withdrawal = Complete awareness, maximum clue visibility
+
+Story Branches:
+* Trust Albert path vs. Investigate independently path
+* Obedience vs. Rebellion
+* Multiple decision points leading to 2+ endings
+
 ---
 
 ## Social Media Theme Connection
@@ -249,6 +304,103 @@ Why They'll Play:
 * Atmospheric world-building
 * Meaningful player agency
 * Thought-provoking themes beyond entertainment
+
+---
+
+## Development Risks
+
+### Risk 1: Scope Creep & Time Constraints
+
+Challenge:   
+Adding more endings and player choices can rapidly balloon into numerous scenarios requiring extensive coding, asset creation, and testing. This threatens our ability to deliver a quality game within the 4-month timeline.
+
+Impact: HIGH  
+Probability: HIGH
+
+Mitigation Strategies:
+* Lock core narrative to 2 primary endings maximum
+* Define clear decision points early in development
+* Create modular story system allowing easy expansion if time permits
+* Prioritize polish on existing content over adding new branches
+* Regular scope reviews at each milestone
+
+### Risk 2: Story Engagement (Inherent Challenge of Story Games)
+
+Challenge: 
+Story games aren't "inherently fun" like action games. Success depends entirely on making players emotionally invested in the narrative. If players don't care about Andromeda or the mystery, the game fails regardless of technical quality.
+
+Impact: CRITICAL  
+Probability: MEDIUM
+
+Mitigation Strategies:
+* Playtesting narrative beats with target audience early
+* Strong character development for Andromeda
+* Gradual revelation of mystery to maintain suspense
+* Emotional hooks in first 10 minutes of gameplay
+* Reference successful story games (Mouthwashing, Signalis) for pacing
+
+### Risk 3: Complex Interacting Systems
+
+**Programming Perspective:**
+* Multiple branching paths increase debugging complexity
+* State management across player choices becomes exponentially difficult
+* Integration between narrative, visual changes, and gameplay systems
+* Risk of bugs breaking immersion
+
+**Narrative Perspective:**
+* Managing consistency across multiple story branches
+* Avoiding plot holes or weak narrative elements
+* Balancing player freedom with coherent storytelling
+* Ensuring all endings feel satisfying
+
+Impact: MEDIUM  
+Probability: MEDIUM
+
+Mitigation Strategies:
+* Thorough documentation of all story branches and variables
+* Regular team sync meetings between programming and writing
+* Automated testing for critical story paths
+* Code review process for narrative-affecting systems
+* Buffer time in schedule for bug fixing
+
+### Risk 4: Team Experience with Git/GitHub
+
+Challenge:
+2 team members are Git beginners, 2 are programmers learning branching workflows. Learning curve could slow development
+
+Impact: MEDIUM  
+Probability: MEDIUM
+
+Mitigation Strategies:
+* Lead programmer (Haasya) conducts Git workshops
+* Pair programming sessions for complex merges
+* Clear branching strategy documentation
+* Simplified workflow for non-programmers (GitHub Desktop)
+* Regular Git troubleshooting support
+
+---
+
+## Inspirations
+
+### Signalis
+Influence: Space setting, psychological horror elements, 3D aesthetic  
+What We're Taking: Atmospheric tension, retro-futuristic visual style, gradual revelation of disturbing truth
+
+### Mouthwashing
+Influence: Story design, narrative pacing, gameplay integration  
+What We're Taking: Character-driven horror, confined space tension, minimalist gameplay supporting story
+
+### Among Us
+Influence: Task-based gameplay, mini-games  
+What We're Taking: Simple but engaging task mechanics, suspicious undertones, social deception themes
+
+### Portal
+Influence: AI antagonist (DOLOS-XIII similar to GLaDOS), puzzle design, world-building  
+What We're Taking: Dark humor in AI dialogue, environmental storytelling, testing player compliance
+
+---
+
+*Last Updated: January 20, 2026*
 
 
 
