@@ -18,12 +18,24 @@ Play as andy, a ship tech who begins to discover her ships dark secrets
 
 ## Milestones
 
-- [Milestone 1](Milestone-1) - Project Setup & Initial Planning
-- [Milestone 2](Milestone-2) - Pitch & Design Document
+### Completed Milestones
+- **[Milestone 1: Team Formation](Milestone-1)** - Jan 12, 2026 
+
+### Current Milestones
+- **[Milestone 2:: Pitch and Preliminary Design](Milestone-2)** - Due jan 20,2026
+
+### Upcoming Milestones
+- **Milestone 3: Paper Prototype** - Due Jan 30, 2026
+- **Milestone 4: Design Document** - Due Feb 2, 2026
+- **Milestone 5: Tech Demo** - Due Feb 13, 2026
+- **Milestone 6: Vertical Slice** - Due Mar 4, 2026
+- **Milestone 7: Beta** - Due Mar 27, 2026
+- **Milestone 8: Trailer** - Due Apr 2, 2026
+- **Milestone 9: Gold Release** - Due Apr 12, 2026
 
 ## Quick Links
 
 - [Project board](https://github.com/users/azya404/projects/1)
 - [gh repo](https://github.com/azya404/sunset16) 
 
-Last updated: January 19, 2026
+Last updated: January 20, 2026
