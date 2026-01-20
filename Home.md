@@ -1,18 +1,19 @@
 # SUNSET16 Wiki
 
-welcome to the SUNSET16 game dev documentation
+Welcome to the SUNSET16 game development documentation :)
 
-this wiki was created as the living documentation of our cmput250 game (SUNSET16) by supernova studios. It is primarily organized by milestones though is subject to evolve throughout development. all versions of requirements and desogn docs are archived with modifcation records 
+This wiki serves as the living documentation for our CMPUT 250 group project by SuperNova Studios  
+
+This wiki is organized by milestones and will evolve throughout development. All versions of requirements and design documents are archived with modification records.
 
 ---
 
-## About our game
+## About SUNSET16
 
-SEUNSET16 is a pyschological space thriller game that explores AI manipulation through social media manipulation.  
-Play as andy, a ship tech who begins to discover her ships dark secrets
+SUNSET16 is a psychological space thriller exploring AI manipulation through social media behavior. Play as Andromeda, a ship technician discovering the truth about her AI "companion" and the cruise liner's dark secrets
 
-- Game type: story driven puzzle adventure
-- setting: space cruiser liner
+- Game Type: story driven puzzle adventure
+- Setting: space cruiser liner
 - theme: AI vs reality, social media manipulation
 - team: supernova studios (6 members)
 
@@ -22,7 +23,7 @@ Play as andy, a ship tech who begins to discover her ships dark secrets
 - **[Milestone 1: Team Formation](Milestone-1)** - Jan 12, 2026 
 
 ### Current Milestones
-- **[Milestone 2:: Pitch and Preliminary Design](Milestone-2)** - Due jan 20,2026
+- **[Milestone 2:: Pitch and Preliminary Design](Milestone-2)** - Due Jan 20,2026
 
 ### Upcoming Milestones
 - **Milestone 3: Paper Prototype** - Due Jan 30, 2026
@@ -36,6 +37,6 @@ Play as andy, a ship tech who begins to discover her ships dark secrets
 ## Quick Links
 
 - [Project board](https://github.com/users/azya404/projects/1)
-- [gh repo](https://github.com/azya404/sunset16) 
+- [GitHub Repository](https://github.com/azya404/sunset16) 
 
 Last updated: January 20, 2026
