@@ -14,11 +14,18 @@
    - [DOLOS-XIII](#dolos-xiii)
    - [Albert](#albert)
 5. [Settings and environments](#settings--environments)
-6. [Game Play Mechanics](#gameplay-mechanics)
-7. [social media theme](#social-media-theme)
-8. [target audience](#target-audience)
-9. [dev risks](#development-risks)
-10. [inspo](#inspirations)
+6. [Gameplay Mechanics](#gameplay-mechanics)
+   - [Daily Routine Loop](#daily-routine-loop)
+   - [Core Mechanics](#core-mechanics)
+   - [Progression Systems](#progression-systems)
+7. [Social Media Theme](#social-media-theme)
+   - [Primary Theme: AI vs Reality](#primary-theme-ai-vs-reality)
+   - [Sub-Themes](#sub-themes)
+8. [Target Audience](#target-audience)
+   - [Primary Demographics](#primary-demographics)
+   - [Secondary Demographics](#secondary-demographics)
+9. [Development risks](#development-risks)
+10. [Inspirations](#inspirations)
 
 ---
 
