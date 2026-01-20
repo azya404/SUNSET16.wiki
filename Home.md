@@ -14,8 +14,8 @@ SUNSET16 is a psychological space thriller exploring AI manipulation through soc
 
 - Game Type: story driven puzzle adventure
 - Setting: space cruiser liner
-- theme: AI vs reality, social media manipulation
-- team: supernova studios (6 members)
+- Theme: AI vs reality, social media manipulation
+- Team: supernova studios (6 members)
 
 ## Milestones
 
