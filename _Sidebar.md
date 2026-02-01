@@ -7,6 +7,7 @@
 ### 📋 Milestones
 - [Milestone 1: Team formation](Milestone-1)
 - [Milestone 2: Pitch](Milestone-2)
+- [Milestone 3: Paper Prototype](Milestone-3)
 
 ---
 
