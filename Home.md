@@ -21,13 +21,13 @@ SUNSET16 is a psychological space thriller exploring AI manipulation through soc
 
 ### Completed Milestones
 - **[Milestone 1: Team Formation](Milestone-1)** - Jan 12, 2026 
+- **[Milestone 2: Pitch and Preliminary Design](Milestone-2)** - Jan 20,2026
+- **[Milestone 3: Paper Prototype](Milestone-3)** - Jan 30, 2026
 
 ### Current Milestones
-- **[Milestone 2:: Pitch and Preliminary Design](Milestone-2)** - Due Jan 20,2026
+- **[Milestone 4: Design Document](Milestone-4)** - Due Feb 2, 2026
 
 ### Upcoming Milestones
-- **Milestone 3: Paper Prototype** - Due Jan 30, 2026
-- **Milestone 4: Design Document** - Due Feb 2, 2026
 - **Milestone 5: Tech Demo** - Due Feb 13, 2026
 - **Milestone 6: Vertical Slice** - Due Mar 4, 2026
 - **Milestone 7: Beta** - Due Mar 27, 2026
@@ -36,7 +36,11 @@ SUNSET16 is a psychological space thriller exploring AI manipulation through soc
 
 ## Quick Links
 
-- [Project board](https://github.com/users/azya404/projects/1)
+- [Project board - Master View](https://github.com/users/azya404/projects/1)
+  - Game View
+  - Role View
+  - Milestone View
+
 - [GitHub Repository](https://github.com/azya404/sunset16) 
 
-Last updated: January 20, 2026
+Last updated: February 1, 2026
