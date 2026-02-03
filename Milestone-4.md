@@ -47,6 +47,7 @@ The game starts with a visual novel-style cutscene of the main character (Androm
 * Mirror & pills - Every day in the game the player chooses whether or not to take the pill given to them, also seeing themselves in the mirror.
 * Escape pod - The final task where once completed can be interacted with to finish the game and escape the ship.
 ### Characters
+https://github.com/azya404/SUNSET16/wiki/Milestone-2#characters
 * Andromeda (the Player) - A 28 year old technician aboard the ship to be away from Earth.
 * DOLOS-XIII (SUNSET16 AI) - The high-tech AI using the people aboard the ship to obtain data and become smarter, manipulating the people aboard the ship to learn more about how humans function and how to keep them under control.
 * Albert (Online Co-worker) - While he is another worker aboard the ship, the player only interacts with a version of him created by DOLOS-XIII to further manipulate and study them and try to keep them under control.
