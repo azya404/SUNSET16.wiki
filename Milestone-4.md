@@ -2,32 +2,32 @@
 ## MDA Framework
 ### Design & Aesthetics
 * Melancholic, monotonous/repetitive, eerie, isolating and lonely, along with an oppressive atmosphere and environment.
-* A limited colour palette (cool greys, whites, light blues - think sci-fi corporate colour palette) except for certain points of interest like lounge rooms.
+* A limited colour palette (cool greys, whites, light blues - think sci-fi corporate colour palette) except for certain points of interest like parts of the lounge room.
 * A semi-realistic art style, with an emphasis on a grim space/corporate/minimalistic aesthetic.
 * An isolating feeling with the lack of physical human touch. Any human interaction is limited to the console chat feature, with a co-worker that the Player never sees physically.
 * Mechanical looking/feeling, with an emphasis on conformity 
-* The ending has two main endings:
+* The ending has two main branches:
   * Freedom/relief/hopeful/new start if the player chooses the good ending
-  * Hopelessness/bleakness if the player chooses the bad ending
+  * Hopelessness/bleakness/futility if the player chooses the bad ending
 ### Dynamics & Gameplay
-* Exploring the ship and completing regular/puzzle tasks to progress the story and unlock lore (dependent on whether the Player chooses to take the pill or not).
+* Exploring the ship and completing regular/puzzle tasks to progress the story and discover lore (dependent on whether the Player chooses to take the pill or not).
 * Making choices that will lead to branching paths and endings (taking the pill in the morning, first to three).
 * Programmed day cycle based around work shifts (after each task is complete, the environment lighting changes).
 * There’s a lack of other people (NPCs) on the ship, further cementing the isolating feeling we want on the SUNSET16.
 * Slowly fading character (or altering the character’s contrast or saturation) if the player goes down the “bad” route of taking the pill.
 * Limited items/objects to interact with, except for the maintenance tasks/puzzles the AI informs you to do, along with the chatroom console and other minor features.
-* Mechanical sliding doors with lights indicating unlocked/locked
-* The only person you can interact with is Albert, and only through a screen/chat
-* DOLOS-XIII is very impersonal in his voicelines, treating the player akin to a data point/subject
-* Music is more electronic and rhythmic
-  * Good ending, being a contrast by having warm/bright colours and more natural music (guitar)
-  * Darker music upon reaching the bad ending, with dialogue that implies the situation continues to remain the same
+* Mechanical sliding doors with lights indicating unlocked/locked.
+* The only person you can interact with is Albert, and only through a screen/chat.
+* DOLOS-XIII is very impersonal in his voicelines, treating the player like a data point or test subject.
+* Music is more electronic and rhythmic.
+  * Good ending being a contrast by having warm/bright colours and more natural music (guitar).
+  * Darker music upon reaching the bad ending, with dialogue that implies the situation remains grim.
 ### Mechanics
-* A menu with a choice that results in the player progressing towards one ending or the other
-* Movement in a 2D space, walking between rooms
-* Completing various tasks/puzzles around the map, interacting with them via their own menus
-* Completing certain puzzles progresses the player towards escaping
-* Interacting with another character (Albert) via a selection-based chat system
+* A menu with a choice that results in the player progressing towards one ending or the other.
+* Movement in a 2D space, walking between rooms.
+* Completing various tasks/puzzles around the map, interacting with them via their own menus.
+* Completing certain puzzles progresses the player towards escaping.
+* Interacting with Albert via a selection-based chat system.
 ## Detailed Overview
 ### Walkthrough
 The game starts with a visual novel-style cutscene of the main character (Andromeda) being left alone at what was supposed to be her wedding, with a transition to where the player wakes up in their room onboard the SUNSET16. There, they’ll be prompted to take a daily capsule injection given to them by DOLOS-XIII, and then talk with Albert (a crewmate) via a console. The conversations on the console will be scripted and menu-based (as per any regular dialogue tree). On the first day, when the capsule injection is required, the player will head towards one of three tasks to complete (wires, pressure, circuits), having to complete two variants of that task (easy to medium difficulty). Once this task is done, the player will head back to their room, talk with Albert, and go to bed. **The next day starts the same, with a visual-novel style cutscene that elaborates more on Andromeda’s past after being left by her former fiancé, before waking up and needing to take her daily capsule injection.** However, Andromeda ends up breaking her capsule before injecting it into her body. Reasoning that skipping a dosage for one day after taking it daily for 5 years couldn’t cause any harm, she decides to hide/lie about this information to DOLOS-XIII and continue with her daily routine. However, since the player doesn’t take the pill, the player would have to complete a hard version of a task, along with a “secret” puzzle unbeknownst to DOLOS-XIII, which contributes to one of two ways to end the game. Same as before, after these tasks are complete, the player walks back to their room, talks with Albert, and sleeps. During the following three days, the player will be given a choice of whether or not to take the pill; if they do, the colours will desaturate and they will make progress towards the bad ending. If they don’t, colours will continue to re-saturate, more slight changes to the ship will occur, and the player will be given harder tasks that give them access to more of the ship. Not taking the pill will eventually give them access to an escape pod, let them refuel it, and take them back to Earth, which will be the good ending. However, if the player decides to complete more days on the pill instead of off it, the pills will tally towards a total, and once enough pills are consumed, the bad ending triggers (staying trapped and nearly lifeless on the ship). **Throughout the game, the player will get brief flashbacks to their life on earth, explaining why they came up to the SUNSET16.**
@@ -47,7 +47,6 @@ The game starts with a visual novel-style cutscene of the main character (Androm
 * Mirror & pills - Every day in the game the player chooses whether or not to take the pill given to them, also seeing themselves in the mirror.
 * Escape pod - The final task where once completed can be interacted with to finish the game and escape the ship.
 ### Characters
-https://github.com/azya404/SUNSET16/wiki/Milestone-2#characters
 * Andromeda (the Player) - A 28 year old technician aboard the ship to be away from Earth.
 * DOLOS-XIII (SUNSET16 AI) - The high-tech AI using the people aboard the ship to obtain data and become smarter, manipulating the people aboard the ship to learn more about how humans function and how to keep them under control.
 * Albert (Online Co-worker) - While he is another worker aboard the ship, the player only interacts with a version of him created by DOLOS-XIII to further manipulate and study them and try to keep them under control.
