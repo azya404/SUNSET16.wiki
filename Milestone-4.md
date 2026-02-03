@@ -1,6 +1,7 @@
 # Game
 ## MDA Framework
 ### Design & Aesthetics
+The desired player experience and feelings and the design choices associated with that:
 * Melancholic, monotonous/repetitive, eerie, isolating and lonely, along with an oppressive atmosphere and environment.
 * A limited colour palette (cool greys, whites, light blues - think sci-fi corporate colour palette) except for certain points of interest like parts of the lounge room.
 * A semi-realistic art style, with an emphasis on a grim space/corporate/minimalistic aesthetic.
@@ -10,6 +11,7 @@
   * Freedom/relief/hopeful/new start if the player chooses the good ending
   * Hopelessness/bleakness/futility if the player chooses the bad ending
 ### Dynamics & Gameplay
+Gameplay that will be used to achieve the above experience and aesthetic:
 * Exploring the ship and completing regular/puzzle tasks to progress the story and discover lore (dependent on whether the Player chooses to take the pill or not).
 * Making choices that will lead to branching paths and endings (taking the pill in the morning, first to three).
 * Programmed day cycle based around work shifts (after each task is complete, the environment lighting changes).
@@ -23,11 +25,17 @@
   * Good ending being a contrast by having warm/bright colours and more natural music (guitar).
   * Darker music upon reaching the bad ending, with dialogue that implies the situation remains grim.
 ### Mechanics
+Mechanics and choices the player will be able to make:
 * A menu with a choice that results in the player progressing towards one ending or the other.
 * Movement in a 2D space, walking between rooms.
 * Completing various tasks/puzzles around the map, interacting with them via their own menus.
 * Completing certain puzzles progresses the player towards escaping.
 * Interacting with Albert via a selection-based chat system.
+
+Each of these categories are to play into one another in a way such that the mechanics encourage certain gameplay decisions, which in turn create the desired environment and experience.
+Some direct examples:
+* Player being able to interact with Albert. --> Having choice-based conversations that reveal information or have the player build an artificial connection with Albert. --> A feeling of loneliness and longing as a result of there being no other people on the ship and feeling distant from only being able to have online chats with Albert.
+* Puzzles to complete that work towards escaping after a choice to not take the pill. --> Working towards escaping after exploring the ship and choosing to disobey the instructions of DOLOS-XIII. --> A sense of desperation and motivation as the player works towards freedom from the prison of the ship and mindlessly serving the AI.
 ## Detailed Overview
 ### Walkthrough
 The game starts with a visual novel-style cutscene of the main character (Andromeda) being left alone at what was supposed to be her wedding, with a transition to where the player wakes up in their room onboard the SUNSET16. There, they’ll be prompted to take a daily capsule injection given to them by DOLOS-XIII, and then talk with Albert (a crewmate) via a console. The conversations on the console will be scripted and menu-based (as per any regular dialogue tree). On the first day, when the capsule injection is required, the player will head towards one of three tasks to complete (wires, pressure, circuits), having to complete two variants of that task (easy to medium difficulty). Once this task is done, the player will head back to their room, talk with Albert, and go to bed. **The next day starts the same, with a visual-novel style cutscene that elaborates more on Andromeda’s past after being left by her former fiancé, before waking up and needing to take her daily capsule injection.** However, Andromeda ends up breaking her capsule before injecting it into her body. Reasoning that skipping a dosage for one day after taking it daily for 5 years couldn’t cause any harm, she decides to hide/lie about this information to DOLOS-XIII and continue with her daily routine. However, since the player doesn’t take the pill, the player would have to complete a hard version of a task, along with a “secret” puzzle unbeknownst to DOLOS-XIII, which contributes to one of two ways to end the game. Same as before, after these tasks are complete, the player walks back to their room, talks with Albert, and sleeps. During the following three days, the player will be given a choice of whether or not to take the pill; if they do, the colours will desaturate and they will make progress towards the bad ending. If they don’t, colours will continue to re-saturate, more slight changes to the ship will occur, and the player will be given harder tasks that give them access to more of the ship. Not taking the pill will eventually give them access to an escape pod, let them refuel it, and take them back to Earth, which will be the good ending. However, if the player decides to complete more days on the pill instead of off it, the pills will tally towards a total, and once enough pills are consumed, the bad ending triggers (staying trapped and nearly lifeless on the ship). **Throughout the game, the player will get brief flashbacks to their life on earth, explaining why they came up to the SUNSET16.**
