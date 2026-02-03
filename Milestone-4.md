@@ -1,4 +1,4 @@
-# Game
+# Game View
 ## MDA Framework
 ### Design & Aesthetics
 The desired player experience and feelings and the design choices associated with that:
@@ -47,13 +47,15 @@ The game starts with a visual novel-style cutscene of the main character (Androm
 * Escape pod room - The final room of the good ending where one last puzzle is to be solved before the player can escape the ship and head back to Earth. Unlocked after the player goes to the other secret rooms on previous days and completes the associated puzzles.
 * Earth - Only seen as a cutscene for the good ending after using the escape pod, but depicts a lush, forested area with a small town or village off in the distance.
 ### Objects
-* Doors
-* Wires task - Fixing/reconnecting wires in a grid.
-* Fuel/oxygen task - Turning valves/faucets and transferring fuel/oxygen between tanks to get to a certain amount.
-* Circuit task - Activating a combination of buttons/switches in accordance with a series of logic gates.
-* Talking with Albert - A computer with a chatting application to have choice-based conversations with Albert.
-* Mirror & pills - Every day in the game the player chooses whether or not to take the pill given to them, also seeing themselves in the mirror.
-* Escape pod - The final task where once completed can be interacted with to finish the game and escape the ship.
+* Doors - Can be locked and unlocked (unlocked by completing certain puzzles) and are walked through without explicit interaction. Transitions between rooms.
+* Wires task - Fixing/reconnecting wires in a grid. Wires are drawn in a grid to connect to appropriate coloured ends, with all wires fitting exactly in the grid. Found in the server room.
+* Fuel/oxygen task - Turning valves/faucets and transferring fuel/oxygen between tanks to get to a certain amount. Fuel/oxygen is transferred by clicking the valve of one tank and the valve of another. Found in the maintenance room.
+* Circuit task - Activating a combination of buttons/switches in accordance with a series of logic gates. Buttons/switches can be activated and deactivated, but no visual indicator is given to show which attached lines and gates are activated to add challenge. Found in the navigation room.
+* Talking with Albert - A computer with a chatting application to have choice-based conversations with Albert. Choices appear on the screen and the player continues with chat by clicking one of the available options.
+* Mirror & pills - Every day in the game the player chooses whether or not to take the pill given to them, also seeing themselves in the mirror. Two buttons appear where the player makes their choice by clicking on one of the two of them, a related small cutscene playing afterwards. Found in Andromeda's bedroom.
+* Escape pod - The final puzzle where once completed can be interacted with to finish the game and escape the ship. The task is interacted with similar to all other puzzles in the game and will contain a mixture of all types of tasks throughout the game. Found in the escape pod room.
+* Various items - Can be collected by interacting with them and are necessary in order to complete the puzzles that lead to escaping the ship. Items are applied automatically when the player has them and opens the appropriate puzzle. Found scattered throughout the map at certain points.
+* USB sticks - Can be found around the ship and collected, unlocking additional story and lore to the computer used to talk with Albert and can be accessed by a different menu on the computer. Found scattered throughout the map.
 ### Characters
 * Andromeda (the Player) - A 28 year old technician aboard the ship to be away from Earth.
 * DOLOS-XIII (SUNSET16 AI) - The high-tech AI using the people aboard the ship to obtain data and become smarter, manipulating the people aboard the ship to learn more about how humans function and how to keep them under control.
