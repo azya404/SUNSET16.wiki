@@ -1,3 +1,44 @@
+# Milestone 4: Design Document (Game View)
+
+## Quick Navigation/Table of Contents
+* [Links](#links)
+* [Game View](#game-view)
+  * [MDA Framework](#mda-framework)
+    * [Design & Aesthetics](#design--aesthetics)
+    * [Dynamics & Gameplay](#dynamics--gameplay)
+    * [Mechanics](#mechanics)
+    * [Flow](#flow)
+  * [Detailed Overview](#detailed-overview)
+    * [Walkthrough](#walkthrough)
+    * [Locations](#locations)
+    * [Objects](#objects)
+    * [Characters](#characters)
+    * [Mechanics](#mechanics-1)
+    * [Branching Paths Summary](#branching-paths-summary)
+* [Role View](#role-view)
+* [Milestone View](#milestone-view)
+* [Team Information](#team-information)
+* [Development Risks & Contingency](#development-risks--contingency)
+
+---
+
+# Links
+
+* [Pitch Presentation](https://docs.google.com/presentation/d/1i0tsNJTiZsx1XgZ8Gz0Q6Rr050zAjoKihn5oLfzhSqc/edit?usp=sharing)
+* [Milestone 2 Wiki](https://github.com/azya404/SUNSET16/wiki/Milestone-2) (an initial comprehensive design doc that exceeded original M2 requirements)
+* [Paper Prototype Video](https://drive.google.com/file/d/1PEYq3PPrXj11r4ZSfgYaPQL_Av9M1lTk/view?usp=drive_link)
+* [Paper Prototype Written Discussion](https://drive.google.com/file/d/1ls-rgOLeTh_9d2YZrfY-Cdo4aeLzonwA/view?usp=drive_link)
+
+[Master Project Board](https://github.com/users/azya404/projects/1)
+[Milestone View](https://github.com/users/azya404/projects/1/views/5)
+[Role View](https://github.com/users/azya404/projects/1/views/6)
+[Internal Milestone tracker](https://github.com/users/azya404/projects/1/views/8)
+
+* [System Architecture Whiteboard on canvas](https://www.canva.com/design/DAG_0kIDTu8/eIaBvcAJisEniLDKFz8opA/edit) - for system architecture and scene/ui flow (in progress, awaiting weekly meeting with EP)
+* [Game Overview/Flow Whiteboard also on canvas](link) - our visual brainstorm and flow/sequence board (discord chats converted into visuals and order)
+
+---
+
 # Game View
 ## MDA Framework
 ### Design & Aesthetics
