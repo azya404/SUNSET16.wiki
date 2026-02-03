@@ -40,12 +40,33 @@ Some direct examples:
 ### Walkthrough
 The game starts with a visual novel-style cutscene of the main character (Andromeda) being left alone at what was supposed to be her wedding, with a transition to where the player wakes up in their room onboard the SUNSET16. There, they’ll be prompted to take a daily capsule injection given to them by DOLOS-XIII, and then talk with Albert (a crewmate) via a console. The conversations on the console will be scripted and menu-based (as per any regular dialogue tree). On the first day, when the capsule injection is required, the player will head towards one of three tasks to complete (wires, pressure, circuits), having to complete two variants of that task (easy to medium difficulty). Once this task is done, the player will head back to their room, talk with Albert, and go to bed. The next day starts the same, with a visual-novel style cutscene that elaborates more on Andromeda’s past after being left by her former fiancé, before waking up and needing to take her daily capsule injection. However, Andromeda ends up breaking her capsule before injecting it into her body. Reasoning that skipping a dosage for one day after taking it daily for 5 years couldn’t cause any harm, she decides to hide/lie about this information to DOLOS-XIII and continue with her daily routine. However, since the player doesn’t take the pill, the player would have to complete a hard version of a task, along with a “secret” puzzle unbeknownst to DOLOS-XIII, which contributes to one of two ways to end the game. Same as before, after these tasks are complete, the player walks back to their room, talks with Albert, and sleeps. During the following three days, the player will be given a choice of whether or not to take the pill; if they do, the colours will desaturate and they will make progress towards the bad ending. If they don’t, colours will continue to re-saturate, more slight changes to the ship will occur, and the player will be given harder tasks that give them access to more of the ship. Not taking the pill will eventually give them access to an escape pod, let them refuel it, and take them back to Earth, which will be the good ending. However, if the player decides to complete more days on the pill instead of off it, the pills will tally towards a total, and once enough pills are consumed, the bad ending triggers (staying trapped and nearly lifeless on the ship).
 ### Locations
-* Andromeda’s room (the “home base”) - Where each day starts with the player waking up from sleeping in their pod. Contains the pill and computer to talk with Albert.
-* Hallways (connecting all rooms) - Transitions between other rooms on the ship where DOLOS-XIII will give announcements to the player (good morning, all tasks completed, etc.).
-* Hub/lounge room - A large room in the ship which branches off into several other task rooms, mostly containing couches, tables, and assorted decorations.
-* Task rooms (i.e. maintenance room) as well as secret rooms - Places in the ship where the player will have to complete tasks/puzzles as part of their daily routine but also to advance towards escaping. Includes various rooms that each add to the feel of a spaceship and have their own theme/functionality. Connected by hallways and the lounge.
+* Andromeda’s room (the “home base”) - Where each day starts with the player waking up from sleeping in their pod. Contains the pill and computer to talk with Albert. Player actions include: 
+  - Wake up from sleep pod to start the day
+  - Approach the mirror to make the daily pill choice (forced Days 1-2, player choice Days 3+)
+  - Access the computer to have dialogue-tree conversations with Albert
+  - Read collected USB stick lore via the computer application
+  - Return to sleep pod to end the day/shift
+* Hallways (connecting all rooms) - Transitions between other rooms on the ship where DOLOS-XIII will give announcements to the player (good morning, all tasks completed, etc.). Player actions include: 
+  - Traverse between rooms using WASD movement
+  - Receive DOLOS-XIII's announcements via intercom
+  - Pass through mechanical sliding doors (lights indicate locked/unlocked status)
+  - Observe environmental changes based on pill status (desaturation/re-saturation)
+* Hub/lounge room - A large room in the ship which branches off into several other task rooms, mostly containing couches, tables, and assorted decorations. May lead to other hallways where secret/hidden rooms may be unlocked. Player actions include: 
+  - Transit through to access branching task rooms
+  - Notice environmental details that reinforce the isolating atmosphere
+  - Experience day/cycle lighting changes after completing tasks
+* Task rooms (i.e. maintenance room) as well as secret rooms - Places in the ship where the player will have to complete tasks/puzzles as part of their daily routine but also to advance towards escaping. Includes various rooms that each add to the feel of a spaceship and have their own theme/functionality. Connected by hallways and the lounge. Player actions include: 
+  - Complete the wire grid reconnection puzzles (Easy-medium if pill taken, hard if refused)
+  - Solve valve transfer puzzles (Easy-medium if pill taken, hard if refused)
+  - Activate button/switch combinations following logic gate rules (Easy-medium if pill taken, hard if refused)
+  - Complete secret puzzles unbeknownst to DOLOS-XIII (only on a pill refusal day and inside a secret room)
+  - Collect key items required for escape pod activation (only on a pill refusal day | within a hidden room)
+  - Progress toward the good ending escape path (must refuse pill three times in total{not consecutive}, plus all hidden puzzles and hidden objects to be collected for good ending to play)
 * Escape pod room - The final room of the good ending where one last puzzle is to be solved before the player can escape the ship and head back to Earth. Unlocked after the player goes to the other secret rooms on previous days and completes the associated puzzles.
-* Earth - Only seen as a cutscene for the good ending after using the escape pod, but depicts a lush, forested area with a small town or village off in the distance.
+  - Complete final multi-stage puzzle combining all previous puzzle types (wires, fuel, circuits)
+  - Interact with the escape pod to trigger escape sequence
+  - Watch good ending cutscene
+* Earth - Only seen as a cutscene for the good ending after using the escape pod, but depicts a lush, forested area with a small town or village off in the distance. [WISHLIST - may add windows in hallways allowing earth as well as sun to be seen depending on day/night cycle (world state changes})
 ### Objects
 * Doors - Can be locked and unlocked (unlocked by completing certain puzzles) and are walked through without explicit interaction. Transitions between rooms.
 * Wires task - Fixing/reconnecting wires in a grid. Wires are drawn in a grid to connect to appropriate coloured ends, with all wires fitting exactly in the grid. Found in the server room.
@@ -72,3 +93,20 @@ The game starts with a visual novel-style cutscene of the main character (Androm
   * Broken wires
 * Unlocking secret/locked doors. Potential items to allow for access to puzzles that further progress towards escaping.
 * Choosing to take or not take the pill affects the difficulty of puzzles, access to other rooms, and which ending the player will get.
+### Branching Paths Summary
+Pill Counter System:
+* 3 pills taken (total) → Bad ending triggers (trapped, mindless state)
+* 3 pills refused (total) → Good ending unlocked (escape pod accessible)  
+
+Possible Sequences (P = Pill, N = No Pill):  
+
+Days 1 and 2 are scripted and shown as (PN) in brackets. Day 1 forces the player to take the pill (tutorial), and Day 2 forces them to skip it (pill breaks, inciting incident). Player choice begins on Day 3 onwards... (simple truth table below)
+```
+(PN) P P → Bad Ending (Day 4)
+(PN) P N P → Bad Ending (Day 5)
+(PN) P N N → Good Ending (Day 5)
+(PN) N P P → Bad Ending (Day 5)
+(PN) N P N → Good Ending (Day 5)
+(PN) N N → Good Ending (Day 4)
+```
+game length: 4-5 days depending on alternating vs. consistent pill choices
