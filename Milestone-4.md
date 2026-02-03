@@ -1,7 +1,7 @@
 # Milestone 4: Design Document (Game View)
 
 ## Quick Navigation/Table of Contents
-* [Links](#links)
+* [External Links](#external-links)
 * [Game View](#game-view)
   * [MDA Framework](#mda-framework)
     * [Design & Aesthetics](#design--aesthetics)
@@ -17,25 +17,23 @@
     * [Branching Paths Summary](#branching-paths-summary)
 * [Role View](#role-view)
 * [Milestone View](#milestone-view)
-* [Team Information](#team-information)
-* [Development Risks & Contingency](#development-risks--contingency)
 
 ---
 
-# Links
+# External Links
 
 * [Pitch Presentation](https://docs.google.com/presentation/d/1i0tsNJTiZsx1XgZ8Gz0Q6Rr050zAjoKihn5oLfzhSqc/edit?usp=sharing)
 * [Milestone 2 Wiki](https://github.com/azya404/SUNSET16/wiki/Milestone-2) (an initial comprehensive design doc that exceeded original M2 requirements)
 * [Paper Prototype Video](https://drive.google.com/file/d/1PEYq3PPrXj11r4ZSfgYaPQL_Av9M1lTk/view?usp=drive_link)
 * [Paper Prototype Written Discussion](https://drive.google.com/file/d/1ls-rgOLeTh_9d2YZrfY-Cdo4aeLzonwA/view?usp=drive_link)
 
-[Master Project Board](https://github.com/users/azya404/projects/1)
-[Milestone View](https://github.com/users/azya404/projects/1/views/5)
-[Role View](https://github.com/users/azya404/projects/1/views/6)
-[Internal Milestone tracker](https://github.com/users/azya404/projects/1/views/8)
+[Master Project Board](https://github.com/users/azya404/projects/1)  
+[Milestone View](https://github.com/users/azya404/projects/1/views/5)  
+[Role View](https://github.com/users/azya404/projects/1/views/6)  
+[Internal Milestone tracker](https://github.com/users/azya404/projects/1/views/8)  
 
 * [System Architecture Whiteboard on canvas](https://www.canva.com/design/DAG_0kIDTu8/eIaBvcAJisEniLDKFz8opA/edit) - for system architecture and scene/ui flow (in progress, awaiting weekly meeting with EP)
-* [Game Overview/Flow Whiteboard also on canvas](link) - our visual brainstorm and flow/sequence board (discord chats converted into visuals and order)
+* [Game Overview/Flow Whiteboard also on canvas](https://www.canva.com/design/DAG---3W8GM/hzqxMKALaHmvFRfG49913w/edit?utm_content=DAG---3W8GM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) - our visual brainstorm and flow/sequence board (discord chats converted into visuals and order)
 
 ---
 
@@ -151,3 +149,36 @@ Days 1 and 2 are scripted and shown as (PN) in brackets. Day 1 forces the player
 (PN) N N → Good Ending (Day 4)
 ```
 game length: 4-5 days depending on alternating vs. consistent pill choices
+
+---
+
+# Role View
+
+Individual team member roles and responsibilities remain consistent throughout development and can be found in our [M2 team info section](https://github.com/azya404/SUNSET16/wiki/Milestone-2#team-information)
+
+For detailed task breakdowns, current progress, and specific assignments, see our project [master view](https://github.com/users/azya404/projects/1/views/6) and [role view](https://github.com/users/azya404/projects/1/views/6)
+
+Project based role assignments are flexible and may shift as epic tasks, subissues, and subsub issues evolve closer to deadlines to reflect actual development needs (cos deadline needs and goalposts may shift)
+
+subtasks and subsubtasks will be assigned based on necessity and individual preference, accounting for workload and weekly commitments both within and outside this course, using githubs `assignee` feature
+
+---
+
+# Milestone View
+
+For detailed task breakdowns, current progress, and specific assignments, see our project [master view](https://github.com/users/azya404/projects/1/views/6) and [milestone view](https://github.com/users/azya404/projects/1/views/5)
+
+we have used githubs inbuilt [`milestone`](https://github.com/azya404/SUNSET16/milestones) feature to track all grouped milestones by their due dates  
+
+Each milestone corresponds to a course deliverable and is represented as an EPIC card created from the project description, deliverables, and rubric requirements e.g `[M3] Paper prototype (EPIC)` and `[M3] Create prototype written answers`
+* These EPIC cards serve as parent tasks, with subtasks that may be further broken down into sub-subtasks as development progresses
+* **important note**: every milestone includes a recurring/duplicated ish subissue: **[MX] review and refine task breakdown**
+* this prompts us to reassess the expectations of subissues to determine if scope has changed or if tasks require further decomposition into more atomic sub subsub issues
+
+we  also maintain a [roadmap view for internal tracking](https://github.com/users/azya404/projects/1/views/8) of subtasks and subsubtasks, accounting for hard deadlines and content iterations
+* currently this view is empty as it was recently agreed upon and initialized
+* since only three days have passed between the last project deliverable and this submission, we have not yet held our weekly team meeting (held every tue)
+* As such, we have not assigned or ordered tasks based on priority amongst ourselves, as doing so without understanding each others current workload and commitments would be unfair and contrary to the team values established in m1
+
+We also employ `[INTERNAL]` tags to mark tasks meant for team-only visibility and iteration, as well as `[WISHLIST]` tags to track potential features or enhancements that may be implemented if time permits
+* these help us distinguish between core requirements and aspirational additions
