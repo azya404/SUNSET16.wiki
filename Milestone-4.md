@@ -7,8 +7,8 @@
 * An isolating feeling with the lack of physical human touch. Any human interaction is limited to the console chat feature, with a co-worker that the Player never sees physically.
 * Mechanical looking/feeling, with an emphasis on conformity 
 * The ending has two main endings:
-> * Freedom/relief/hopeful/new start if the player chooses the good ending
-> * Hopelessness/bleakness if the player chooses the bad ending
+  * Freedom/relief/hopeful/new start if the player chooses the good ending
+  * Hopelessness/bleakness if the player chooses the bad ending
 ### Dynamics & Gameplay
 * Exploring the ship and completing regular/puzzle tasks to progress the story and unlock lore (dependent on whether the Player chooses to take the pill or not).
 * Making choices that will lead to branching paths and endings (taking the pill in the morning, first to three).
@@ -20,8 +20,8 @@
 * The only person you can interact with is Albert, and only through a screen/chat
 * DOLOS-XIII is very impersonal in his voicelines, treating the player akin to a data point/subject
 * Music is more electronic and rhythmic
-> * Good ending, being a contrast by having warm/bright colours and more natural music (guitar)
-> * Darker music upon reaching the bad ending, with dialogue that implies the situation continues to remain the same
+  * Good ending, being a contrast by having warm/bright colours and more natural music (guitar)
+  * Darker music upon reaching the bad ending, with dialogue that implies the situation continues to remain the same
 ### Mechanics
 * A menu with a choice that results in the player progressing towards one ending or the other
 * Movement in a 2D space, walking between rooms
@@ -57,8 +57,8 @@
 * Application on the desktop used to talk with Albert to view various bits of lore that can be found throughout the ship.
 * A tablet on the arm will display puzzle instructions when in a task.
 * Puzzles/tasks specifics 
-> * Logic circuit 
-> * Water/pressure valve
-> * Wire task
+  * Logic circuit 
+  * Water/pressure valve
+  * Wire task
 * Unlocking secret/locked doors. Potential items to allow for access to puzzles that further progress towards escaping.
 * Choosing to take or not take the pill affects the difficulty of puzzles, access to other rooms, and which ending the player will get.
