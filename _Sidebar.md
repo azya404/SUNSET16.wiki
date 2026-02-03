@@ -14,6 +14,9 @@
 
 ### 🔗 Quick Links
 - [📊 Project Board](https://github.com/users/azya404/projects/1)
+  - [Role View](https://github.com/users/azya404/projects/1/views/6)  
+  - [Milestone View](https://github.com/users/azya404/projects/1/views/5)  
+  - [Internal Milestone Tracker](https://github.com/users/azya404/projects/1/views/8) 
 - [💻 Main Repo](https://github.com/azya404/sunset16)
 
 ---
