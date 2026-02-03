@@ -41,7 +41,7 @@ The game starts with a visual novel-style cutscene of the main character (Androm
 ### Objects
 * Doors
 * Wires task - Fixing/reconnecting wires in a grid.
-* Fuel/Oxygen task - Turning valves/faucets and transferring fuel/oxygen between tanks to get to a certain amount.
+* Fuel/oxygen task - Turning valves/faucets and transferring fuel/oxygen between tanks to get to a certain amount.
 * Circuit task - Activating a combination of buttons/switches in accordance with a series of logic gates.
 * Talking with Albert - A computer with a chatting application to have choice-based conversations with Albert.
 * Mirror & pills - Every day in the game the player chooses whether or not to take the pill given to them, also seeing themselves in the mirror.
@@ -57,8 +57,8 @@ The game starts with a visual novel-style cutscene of the main character (Androm
 * Application on the desktop used to talk with Albert to view various bits of lore that can be found throughout the ship.
 * A tablet on the arm will display puzzle instructions when in a task.
 * Puzzles/tasks specifics 
-  * Logic circuit 
-  * Water/pressure valve
-  * Wire task
+  * Logic circuit
+  * Fuel/oxygen tanks
+  * Broken wires
 * Unlocking secret/locked doors. Potential items to allow for access to puzzles that further progress towards escaping.
 * Choosing to take or not take the pill affects the difficulty of puzzles, access to other rooms, and which ending the player will get.
