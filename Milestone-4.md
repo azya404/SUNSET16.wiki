@@ -31,7 +31,7 @@ Mechanics and choices the player will be able to make:
 * Completing various tasks/puzzles around the map, interacting with them via their own menus.
 * Completing certain puzzles progresses the player towards escaping.
 * Interacting with Albert via a selection-based chat system.
-
+### Flow
 Each of these categories are to play into one another in a way such that the mechanics encourage certain gameplay decisions, which in turn create the desired environment and experience.
 Some direct examples:
 * Player being able to interact with Albert. --> Having choice-based conversations that reveal information or have the player build an artificial connection with Albert. --> A feeling of loneliness and longing as a result of there being no other people on the ship and feeling distant from only being able to have online chats with Albert.
