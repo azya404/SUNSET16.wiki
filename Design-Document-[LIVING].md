@@ -602,7 +602,8 @@ Mitigation Strategies:
 
 ## Quick Reference Links
 
-*links to all other milestones and itch*
+* [Milestone 2](https://github.com/azya404/SUNSET16/wiki/Milestone-2)
+* [Milestone 4](https://github.com/azya404/SUNSET16/wiki/Milestone-4)
 
 ---
 
