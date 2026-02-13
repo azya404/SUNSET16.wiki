@@ -211,7 +211,7 @@ The desired player experience and feelings and the design choices associated wit
 
 ### Technologies Tested
 
-* Asset implementation, cutscenes, via VisualStateController. 
+* Saturation bug, where saturation wouldn’t update on some new saves
 ---
 
 ## Audio & Sound Design
@@ -342,7 +342,7 @@ Game length: 4-5 days depending on alternating vs. consistent pill choices
 
 ### Technologies Tested
 
-*Content to be added*
+* Tablet bug, where the tablet wouldn’t load and save properly
 
 ---
 
