@@ -34,7 +34,7 @@
      - [2. Environmental Puzzle System](#2-environmental-puzzle-system)
      - [3. Movement & Navigation System](#3-movement--navigation-system)
      - [4. Interaction & Dialogue System](#4-interaction--dialogue-system)
-     - [5. Lore Collection & Information System](#5-lore-collection--information-system)
+     - [5. Lore Collection](#5-lore-collection)
      - [6. Save & Persistence System](#6-save--persistence-system)
      - [7. UI & Feedback Systems](#7-ui--feedback-systems)
    - [Programming Architecture Overview](#programming-architecture-overview)
@@ -286,7 +286,7 @@ Game length: 4-5 days depending on alternating vs. consistent pill choices
 
 *Content to be added*
 
-#### 5. Lore Collection & Information System
+#### 5. Lore Collection
 
 *Content to be added*
 
