@@ -1,0 +1,471 @@
+# Design Document [LIVING]
+
+**Version:** `0.0` (update to 1.0 after you guys are done adding in content)  
+**Last Updated:** February 12, 2026  
+**Status:** `Active Development`  
+**Studio:** `SuperNova Studios`  
+
+---
+
+## Table of Contents
+
+1. [Executive Summary](#executive-summary)
+2. [Core Game Vision](#core-game-vision)
+   - [Design Philosophy: MDA Framework](#design-philosophy-mda-framework)
+   - [Primary Themes](#primary-themes)
+   - [Target Audience](#target-audience)
+   - [Inspirational References](#inspirational-references)
+3. [Art & Visual Design](#art--visual-design)
+   - [Art Style & Aesthetic Direction](#art-style--aesthetic-direction)
+   - [Asset Implementation Status](#asset-implementation-status)
+   - [Technologies Tested](#technologies-tested)
+4. [Audio & Sound Design](#audio--sound-design)
+   - [Audio Direction & Philosophy](#audio-direction--philosophy)
+   - [Audio Landscape by Game State](#audio-landscape-by-game-state)
+   - [Sound Effects Implementation](#sound-effects-implementation)
+   - [Technologies Tested](#technologies-tested-1)
+5. [Narrative & Writing](#narrative--writing)
+   - [Primary Narrative Arc](#primary-narrative-arc)
+   - [Character Writing & Voice](#character-writing--voice)
+   - [Narrative Structure & Branching](#narrative-structure--branching)
+   - [Technologies Tested](#technologies-tested-2)
+6. [Game Mechanics & Programming](#game-mechanics--programming)
+   - [Core Mechanics Overview](#core-mechanics-overview)
+     - [1. Daily Pill System](#1-daily-pill-system-central-choice-mechanic)
+     - [2. Environmental Puzzle System](#2-environmental-puzzle-system)
+     - [3. Movement & Navigation System](#3-movement--navigation-system)
+     - [4. Interaction & Dialogue System](#4-interaction--dialogue-system)
+     - [5. Lore Collection & Information System](#5-lore-collection--information-system)
+     - [6. Save & Persistence System](#6-save--persistence-system)
+     - [7. UI & Feedback Systems](#7-ui--feedback-systems)
+   - [Programming Architecture Overview](#programming-architecture-overview)
+   - [Technologies Implemented & Tested](#technologies-implemented--tested)
+7. [Characters & NPCs](#characters--npcs)
+   - [Character Roster](#character-roster)
+     - [Andromeda (Protagonist)](#andromeda-protagonist)
+     - [DOLOS-XIII (AI Antagonist)](#dolos-xiii-ai-antagonist)
+     - [Albert (Digital Companion - NPC)](#albert-digital-companion---npc)
+   - [NPC Behavior & Interaction Systems](#npc-behavior--interaction-systems)
+   - [Character Implementation Status](#character-implementation-status)
+   - [Technologies Tested](#technologies-tested-3)
+8. [Game Locations](#game-locations)
+   - [Location Overview](#location-overview)
+   - [Detailed Location Map](#detailed-location-map)
+     - [1. Personal Quarters](#1-personal-quarters-starting-point)
+     - [2. Hallways & Hub Spaces](#2-hallways--hub-spaces)
+     - [3. Maintenance Room](#3-maintenance-room)
+     - [4. Server Room](#4-server-room)
+     - [5. Engine Room](#5-engine-room)
+     - [6. Navigation Room](#6-navigation-room)
+     - [7. Escape Pod Room](#7-escape-pod-room-final-location)
+     - [8. Lounge Area](#8-lounge-area)
+     - [9. Off-Limits Section](#9-off-limits-section-secret-areas)
+     - [10. Earth](#10-earth-ending-location)
+   - [Location Progression Chart](#location-progression-chart)
+   - [Location Implementation Status](#location-implementation-status)
+9. [Systems Architecture](#systems-architecture)
+   - [Architecture Overview](#architecture-overview-diagram)
+   - [Core Systems Summary](#core-systems-summary)
+     - [SaveManager](#savemanager-persistence-layer)
+     - [GameManager](#gamemanager-game-state--flow)
+     - [DialogueManager](#dialoguemanager-npc-interaction)
+     - [PuzzleManager](#puzzlemanager-mechanic-logic)
+     - [PlayerController](#playercontroller-input--movement)
+     - [UIManager](#uimanager-canvas--menus)
+     - [AudioManager](#audiomanager-sound-playback--music)
+   - [Data Structures & Serialization](#data-structures--serialization)
+   - [Technology Stack](#technology-stack)
+10. [Development Status](#development-status)
+    - [Milestone Timeline](#milestone-timeline)
+    - [Current Implementation Status](#current-implementation-status-as-of-feb-2026)
+    - [Recent Git Commits](#recent-git-commits-last-20)
+    - [Feature Completion Estimate](#feature-completion-estimate)
+11. [Identified Risks & Mitigation](#identified-risks--mitigation)
+    - [Risk Matrix](#risk-matrix)
+    - [Detailed Risk Assessment](#detailed-risk-assessment)
+      - [1. Scope Creep](#1-scope-creep-high-risk)
+      - [2. Story Engagement](#2-story-engagement-medium-risk-critical-impact)
+      - [3. Complex State Management](#3-complex-state-management-medium-risk)
+      - [4. Git Proficiency](#4-git-proficiency-medium-risk)
+      - [5. Timeline Pressure](#5-timeline-pressure-medium-risk)
+      - [6. Polish Time](#6-polish-time-medium-risk)
+12. [Technical Requirements & Testing](#technical-requirements--testing)
+    - [Technology Requirements](#technology-requirements)
+    - [Asset Requirements](#asset-requirements)
+    - [Testing Protocol](#testing-protocol)
+    - [Evaluation Against Design Criteria](#evaluation-against-design-criteria)
+13. [Appendices](#appendices)
+    - [Appendix A: Team Roles & Responsibilities](#appendix-a-team-roles--responsibilities)
+    - [Appendix B: Development Tools & Workflow](#appendix-b-development-tools--workflow)
+    - [Appendix C: Git Workflow Summary](#appendix-c-git-workflow-summary)
+14. [Document History](#document-history)
+15. [Quick Reference Links](#quick-reference-links)
+
+---
+
+## Executive Summary
+
+*Content to be added*
+
+---
+
+## Core Game Vision
+
+### Design Philosophy: MDA Framework
+
+*Content to be added*
+
+### Primary Themes
+
+*Content to be added*
+
+### Target Audience
+
+*Content to be added*
+
+### Inspirational References
+
+*Content to be added*
+
+---
+
+## Art & Visual Design
+
+### Art Style & Aesthetic Direction
+
+*Content to be added*
+
+### Asset Implementation Status
+
+*Content to be added*
+
+### Technologies Tested
+
+*Content to be added*
+
+---
+
+## Audio & Sound Design
+
+### Audio Direction & Philosophy
+
+*Content to be added*
+
+### Audio Landscape by Game State
+
+*Content to be added*
+
+### Sound Effects Implementation
+
+*Content to be added*
+
+### Technologies Tested
+
+*Content to be added*
+
+---
+
+## Narrative & Writing
+
+### Primary Narrative Arc
+
+*Content to be added*
+
+### Character Writing & Voice
+
+*Content to be added*
+
+### Narrative Structure & Branching
+
+*Content to be added*
+
+### Technologies Tested
+
+*Content to be added*
+
+---
+
+## Game Mechanics & Programming
+
+### Core Mechanics Overview
+
+#### 1. Daily Pill System (Central Choice Mechanic)
+
+*Content to be added*
+
+#### 2. Environmental Puzzle System
+
+*Content to be added*
+
+#### 3. Movement & Navigation System
+
+*Content to be added*
+
+#### 4. Interaction & Dialogue System
+
+*Content to be added*
+
+#### 5. Lore Collection & Information System
+
+*Content to be added*
+
+#### 6. Save & Persistence System
+
+*Content to be added*
+
+#### 7. UI & Feedback Systems
+
+*Content to be added*
+
+### Programming Architecture Overview
+
+*Content to be added by haasya*
+
+### Technologies Implemented & Tested
+
+*Content to be added by haasya*
+
+---
+
+## Characters & NPCs
+
+### Character Roster
+
+#### Andromeda (Protagonist)
+
+*Content to be added*
+
+#### DOLOS-XIII (AI Antagonist)
+
+*Content to be added*
+
+#### Albert (Digital Companion - NPC)
+
+*Content to be added*
+
+### NPC Behavior & Interaction Systems
+
+*Content to be added*
+
+### Character Implementation Status
+
+*Content to be added*
+
+### Technologies Tested
+
+*Content to be added*
+
+---
+
+## Game Locations
+
+### Location Overview
+
+*Content to be added*
+
+### Detailed Location Map
+
+#### 1. Personal Quarters (Starting Point)
+
+*Content to be added*
+
+#### 2. Hallways & Hub Spaces
+
+*Content to be added*
+
+#### 3. Maintenance Room
+
+*Content to be added*
+
+#### 4. Server Room
+
+*Content to be added*
+
+#### 5. Engine Room
+
+*Content to be added*
+
+#### 6. Navigation Room
+
+*Content to be added*
+
+#### 7. Escape Pod Room (Final Location)
+
+*Content to be added*
+
+#### 8. Lounge Area
+
+*Content to be added*
+
+#### 9. Off-Limits Section (Secret Areas)
+
+*Content to be added*
+
+#### 10. Earth (Ending Location)
+
+*Content to be added*
+
+### Location Progression Chart
+
+*Content to be added*
+*try use mermaid to create a flowchart, its a markdown supported tool and can be searched up for reference*
+
+### Location Implementation Status
+
+*Content to be added*
+
+---
+
+## Systems Architecture
+
+### Architecture Overview Diagram
+
+*Content to be added by haasya*
+
+### Core Systems Summary
+
+#### SaveManager (Persistence Layer)
+
+*Content to be added by haasya*
+
+#### GameManager (Game State & Flow)
+
+*Content to be added by haasya*
+
+#### DialogueManager (NPC Interaction)
+
+*Content to be added by haasya*
+
+#### PuzzleManager (Mechanic Logic)
+
+*Content to be added by haasya*
+
+#### PlayerController (Input & Movement)
+
+*Content to be added by haasya*
+
+#### UIManager (Canvas & Menus)
+
+*Content to be added by haasya*
+
+#### AudioManager (Sound Playback & Music)
+
+*Content to be added by haasya*
+
+### Data Structures & Serialization
+
+*Content to be added by haasya*
+
+### Technology Stack
+
+*Content to be added by haasya*
+
+---
+
+## Development Status
+
+### Milestone Timeline
+
+*Content to be added*
+
+### Current Implementation Status (as of Feb 2026)
+
+*Content to be added*
+
+### Recent Git Commits (Last 20)
+
+*Content to be added by haasya*
+
+### Feature Completion Estimate
+
+*Content to be added by haasya*
+
+---
+
+## Identified Risks & Mitigation
+
+### Risk Matrix
+
+*Content to be added*
+
+### Detailed Risk Assessment
+
+#### 1. Scope Creep (HIGH RISK)
+
+*Content to be added*
+
+#### 2. Story Engagement (MEDIUM RISK, CRITICAL IMPACT)
+
+*Content to be added*
+
+#### 3. Complex State Management (MEDIUM RISK)
+
+*Content to be added*
+
+#### 4. Git Proficiency (MEDIUM RISK)
+
+*Content to be added*
+
+#### 5. Timeline Pressure (MEDIUM RISK)
+
+*Content to be added*
+
+#### 6. Polish Time (MEDIUM RISK)
+
+*Content to be added*
+
+---
+
+## Technical Requirements & Testing
+
+### Technology Requirements
+
+*Content to be added by haasya*
+
+### Asset Requirements
+
+*Content to be added by haasya*
+
+### Testing Protocol
+
+*Content to be added by haasya*
+
+### Evaluation Against Design Criteria
+
+*Content to be added by haasya*
+
+---
+
+## Appendices
+
+### Appendix A: Team Roles & Responsibilities
+
+*reference the milestone 2 doc here*
+
+### Appendix B: Development Tools & Workflow
+
+*Content to be added by haasya*
+
+### Appendix C: Git Workflow Summary
+
+*Content to be added by haasya*
+
+---
+
+## Document History
+
+*Content to be added*
+
+---
+
+## Quick Reference Links
+
+*links to all other milestones and itch*
+
+---
+
+**Document Status:** `Living Document` Updated regularly as development progresses  
+**Last Review:** `February 12, 2026`  
+**Next Review:** Scheduled right before next major milestone  
+
+
