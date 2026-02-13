@@ -272,31 +272,36 @@ Game length: 4-5 days depending on alternating vs. consistent pill choices
 
 #### 1. Daily Pill System (Central Choice Mechanic)
 
-*Content to be added*
+* The daily pill system ultimately dictates what ending the player gets, while also dictating the moment-to-moment game experience. If the player chooses to run a day without the pill, the environment grows more colourful, tasks get harder, and unique/hidden lore collectibles are available. 
+* Conversely, if the player chooses to run a day with the pill, the environment loses its saturation, tasks get easier, and alternative lore collectibles are given to the player.
 
 #### 2. Environmental Puzzle System
 
-*Content to be added*
+* Tied to the daily pill system, there are alternative wiring tasks that the player can complete
+* When on the pill, the player completes two easy-to-medium wiring tasks 
+* When off the pill, the player completes one hard-wiring task, and a secret puzzle task that contributes towards one of the endings
+* There will be variations of easy to hard puzzle designs throughout each day to keep gameplay more engaging
 
 #### 3. Movement & Navigation System
 
-*Content to be added*
+* The player will move with 8-directional WASD movement. 
+* The map will be small and contained, preventing the player from getting lost and making it easy to navigate. 
 
 #### 4. Interaction & Dialogue System
 
-*Content to be added*
+* The player will interact with Albert through the computer interface in the player’s quarters, through selection-based dialogue
+* The player will also listen to voice lines from DOLOS-XIII as they move through the ship. 
 
 #### 5. Lore Collection
-
-*Content to be added*
+* Player will collect log entries while completing tasks around the ship, giving backstory and information on the history of the SUNSET16
 
 #### 6. Save & Persistence System
-
-*Content to be added*
+* The game can be saved and reloaded
+* Saving and reloading will keep settings and player data intact
 
 #### 7. UI & Feedback Systems
-
-*Content to be added*
+* The majority of UI that the player interacts with are buttons for core system features
+* The UI will react to player input. Buttons will react to clicks and play noises, ensuring the player has a smooth experience in menus
 
 ### Programming Architecture Overview
 
