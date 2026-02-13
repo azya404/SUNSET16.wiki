@@ -610,21 +610,21 @@ Mitigation Strategies:
 # Milestone 5 requirements
 ## Art
 What kind of artstyle did you intend to create, and is it consistent and thematically appropriate?
-* The artstyle of SUNSET16 is hand-drawn animations. This includes sprites, background, and animations. The reason we settled on hand-drawn is because it creates an atmosphere that is almost unsettling, while giving it a distinct look. Here, we drew inspiration from Signalis: we liked the slick, futuristic look and decided to go in that direction.
-What technologies must be tested yo ensure your art fits within the game properly? Are they in the tech demo?
+* The artstyle of SUNSET16 is hand-drawn animations. This includes sprites, background, and animations. The reason we settled on hand-drawn is that it creates an atmosphere that is almost unsettling, while giving it a distinct look. Here, we drew inspiration from Signalis: we liked the slick, futuristic look and decided to go in that direction.
+What technologies must be tested to ensure your art fits within the game properly? Are they in the tech demo?
 * The biggest thing that we needed to add is the ability to play cutscenes. The cutscenes, which will be comicbook-esque panels, are important for the introduction, the flashbacks, and for the ending sequence. We have the ability to play cutscenes added to the tech demo. The cutscenes are not done yet, but as they are simply static images, they won't take prohibitively long to make. 
 ## Sound
 Does your game include a soundtrack and/or sound effects?
-* Yes, SUNSET16 includes an original soundtrack and custom sound effect
+* Yes, SUNSET16 includes an original soundtrack and custom sound effects.
 What technologies must be tested to ensure your sound works properly within the game? Are they in the tech demo?
 * We have the AudioManager singleton, which is responsible for controlling audio. This will be the primary controller for all sounds in the game
 ## Writing/Narration
 What is the narrative and how is it evoked (ex. through writing, atmosphere, characters, setting, etc.)?
-* The story (described in detail above) will be told through the use of flashback cutscenes, voice lines from DOLOS-XIII, talking with Albert, and log entries found around the map. We have the ability to play cutscenes, do voice lines, and we have the ability to bring up tablets to interrupt gameplay, allowing for log entries and interactions with Albert.
+* The story (described in detail above) will be told through the use of flashback cutscenes, voice lines from DOLOS-XIII, and log entries found around the map. We have the ability to play cutscenes, do voice lines, and we have the ability to bring up tablets to interrupt gameplay, allowing for log entries to be read.
 ## Programming
 What core mechanics must be implemented (ex. player movement, puzzle logic, etc.) in the game?
-* The core mechanics are walking around, interacting with object, and interactions through menus. This includes Albert and puzzles. The puzzles are done, and we can pull up menus and interact with them. The branching narrative has also been implemented. 
-Does you game have NPCs/what technology is needed for them?
+* The core mechanics are walking around, interacting with objects, and interacting through menus. This includes Albert and puzzles. The puzzles are done, and we can pull up menus and interact with them. The branching narrative has also been implemented. 
+Does your game have NPCs/what technology is needed for them?
 * Our game does have NPCs, but they are limited in scope. Albert will only have interactions through a screen and choice-driven dialogue. We have a screen and the story paths implemented. DOLOS-XIII will have interactions through voice lines with the player. We can play audio in the game.  
 
 ---
