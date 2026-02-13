@@ -315,25 +315,26 @@ Game length: 4-5 days depending on alternating vs. consistent pill choices
 
 #### Andromeda (Protagonist)
 
-A 28-year-old woman who was abandoned at her wedding and now works on the SUNSET16 as an electrician. Hurt by people, she's a bit hesitant to build up relationships and mostly relies on herself. She's a critical thinker and not one to back down from a challenge, often wanting to think things through herself rather than blindly following orders. Despite her more individualistic nature, she appreciated the company of Albert during her time on the SUNSET16, being able to have at least some sort of connection with someone.
+* A 28-year-old woman who was abandoned at her wedding and now works on the SUNSET16 as an electrician. Hurt by people, she's a bit hesitant to build up relationships and mostly relies on herself. She's a critical thinker and not one to back down from a challenge, often wanting to think things through herself rather than blindly following orders. Despite her more individualistic nature, she appreciated the company of Albert during her time on the SUNSET16, being able to have at least some sort of connection with someone.
 
 #### DOLOS-XIII (AI Antagonist)
 
-The high-tech AI uses the people aboard the ship to obtain data and become smarter, manipulating the people aboard the ship to learn more about how humans function and how to keep them under control. It guides the ship, taking care of all the background systems and guidance to keep the ship in orbit, among other things. It also controls which people get released from their pods to work at any given time, so it can study them. To speak to the workers on the ship and give announcements, the ship uses an intercom system that goes across the whole ship.
+* The high-tech AI uses the people aboard the ship to obtain data and become smarter, manipulating the people aboard the ship to learn more about how humans function and how to keep them under control. It guides the ship, taking care of all the background systems and guidance to keep the ship in orbit, among other things. It also controls which people get released from their pods to work at any given time, so it can study them. To speak to the workers on the ship and give announcements, the ship uses an intercom system that goes across the whole ship.
 
 #### Albert (Digital Companion - NPC)
 
-While he is another worker aboard the ship, the player only interacts with a version of him created by DOLOS-XIII to further manipulate and study them and try to keep them under control. His personality is meant to be welcoming and friendly, yet he subtly encourages the player to continue following the orders of DOLOS-XIII. As an AI adaptation of a real person, he can also seem a bit flat or artificial, though he does a decent job of not letting that come through.
+* While he is another worker aboard the ship, the player only interacts with a version of him created by DOLOS-XIII to further manipulate and study them and try to keep them under control. His personality is meant to be welcoming and friendly, yet he subtly encourages the player to continue following the orders of DOLOS-XIII. As an AI adaptation of a real person, he can also seem a bit flat or artificial, though he does a decent job of not letting that come through.
 
 ### NPC Behavior & Interaction Systems
 
-Interaction with Albert is strictly handled within the chatroom feature (a menu pop-up).
-Interaction with DOLOS-XIII is done strictly through voice lines and text pop-ups throughout the game (with no specific interaction feature).
-Voice lines for Andromeda similarly take place throughout the game, with specific areas where she has dialogue with herself (such as in the mirror).
+* Interaction with Albert is strictly handled within the chatroom feature (a menu pop-up).
+* Interaction with DOLOS-XIII is done strictly through voice lines and text pop-ups throughout the game (with no specific interaction feature).
+* Voice lines for Andromeda similarly take place throughout the game, with specific areas where she has dialogue with herself (such as in the mirror).
 
 ### Character Implementation Status
 
-*Content to be added*
+* Andromeda can be controlled by the player with WASD movement
+* The systems in which the chatroom feature with Albert is implemented in-game with menu pop-ups, which also double as the feature for DOLOS-XIII voice lines
 
 ### Technologies Tested
 
