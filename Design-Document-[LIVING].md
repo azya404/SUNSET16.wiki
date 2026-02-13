@@ -127,9 +127,9 @@ Completing various tasks/puzzles around the map, interacting with them via their
 Completing certain puzzles progresses the player towards escaping.
 Interacting with Albert via a selection-based chat system.
 
-
+ 
  - Gameplay:
-The player will go through the game and explore the spaceship to find and solve puzzles, and experience the story through interactions with Albert and trough lore entries found around the spaceship.
+Gameplay that will be used to achieve the above experience and aesthetic: Exploring the ship and completing regular/puzzle tasks to progress the story and discover lore (dependent on whether the Player chooses to take the pill or not). Making choices that will lead to branching paths and endings (taking the pill in the morning, first to three). Programmed day cycle based around work shifts (after each task is complete, the environment lighting changes). There’s a lack of other people (NPCs) on the ship, further cementing the isolating feeling we want on the SUNSET16. Slowly fading character (or altering the character’s contrast or saturation) if the player goes down the “bad” route of taking the pill. Limited items/objects to interact with, except for the maintenance tasks/puzzles the AI informs you to do, along with the chatroom console and other minor features. Mechanical sliding doors with lights indicating unlocked/locked. The only person you can interact with is Albert, and only through a screen/chat. DOLOS-XIII is very impersonal in his voicelines, treating the player like a data point or test subject. Music is more electronic and rhythmic. Good ending being a contrast by having warm/bright colours and more natural music (guitar). Darker music upon reaching the bad ending, with dialogue that implies the situation remains grim.
 
  - Experience: 
 The player will experience an oppressive and mysterious environment. In that environment, they will need use their wits to make their way through the spaceship.
@@ -152,7 +152,10 @@ The player will experience an oppressive and mysterious environment. In that env
 
 ### Art Style & Aesthetic Direction
 
-*Content to be added*
+The desired player experience and feelings and the design choices associated with that:
+* Melancholic, monotonous/repetitive, eerie, isolating and lonely, along with an oppressive atmosphere and environment.
+* A limited colour palette (cool greys, whites, light blues - think sci-fi corporate colour palette) except for certain points of interest like parts of the lounge room.
+* A semi-realistic art style, with an emphasis on a grim space/corporate/minimalistic aesthetic.
 
 ### Asset Implementation Status
 
