@@ -195,11 +195,29 @@ The game starts with a visual novel-style cutscene of the main character (Androm
 
 ### Character Writing & Voice
 
-*Content to be added*
+ * Andromeda (the Player) - A 28-year-old woman who was abandoned at her wedding and now works on the SUNSET16 as an electrician. Hurt by people, she's a bit hesitant to build up relationships and mostly relies on herself. She's a critical thinker and not one to back down from a challenge, often wanting to think things through herself rather than blindly following orders. Despite her more individualistic nature, she appreciated the company of Albert during her time on the SUNSET16, being able to have at least some sort of connection with someone.
+ * DOLOS-XIII (SUNSET16 AI) - The high-tech AI using the people aboard the ship to obtain data and become smarter, manipulating the people aboard the ship to learn more about how humans function and how to keep them under control. It guides the ship, taking care of all the background systems and guidance to keep the ship in orbit, among other things. It also controls which people get released from their pods to work at any given time, so it can study them. To speak to the workers on the ship and give announcements, the ship uses an intercom system that goes across the whole ship.
+ * Albert (Online Co-worker) - While he is another worker aboard the ship, the player only interacts with a version of him created by DOLOS-XIII to further manipulate and study them and try to keep them under control. His personality is meant to be welcoming and friendly, yet he subtly encourages the player to continue following the orders of DOLOS-XIII. As an AI adaptation of a real person, he can also seem a bit flat or artificial, though he does a decent job of not letting that come through.
+
 
 ### Narrative Structure & Branching
 
-*Content to be added*
+Pill Counter System:
+* 3 pills taken (total) → Bad ending triggers (trapped, mindless state)
+* 3 pills refused (total) → Good ending unlocked (escape pod accessible)  
+
+Possible Sequences (P = Pill, N = No Pill):  
+
+Days 1 and 2 are scripted and shown as (PN) in brackets. Day 1 forces the player to take the pill (tutorial), and Day 2 forces them to skip it (pill breaks, inciting incident). Player choice begins on Day 3 onwards... (simple truth table below)
+```
+(PN) P P → Bad Ending (Day 4)
+(PN) P N P → Bad Ending (Day 5)
+(PN) P N N → Good Ending (Day 5)
+(PN) N P P → Bad Ending (Day 5)
+(PN) N P N → Good Ending (Day 5)
+(PN) N N → Good Ending (Day 4)
+```
+Game length: 4-5 days depending on alternating vs. consistent pill choices
 
 ### Technologies Tested
 
