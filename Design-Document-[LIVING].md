@@ -156,30 +156,31 @@ The desired player experience and feelings and the design choices associated wit
 * Melancholic, monotonous/repetitive, eerie, isolating and lonely, along with an oppressive atmosphere and environment.
 * A limited colour palette (cool greys, whites, light blues - think sci-fi corporate colour palette) except for certain points of interest like parts of the lounge room.
 * A semi-realistic art style, with an emphasis on a grim space/corporate/minimalistic aesthetic.
+* Cutscenes with tweening
 
 ### Asset Implementation Status
 
-*Content to be added*
+* Several assets have been created, along with sample cutscenes, but not implemented. Placeholder assets are in the tech demo, and will be added in the future
 
 ### Technologies Tested
 
-*Content to be added*
-
+* Asset implementation, cutscenes, via VisualStateController. 
 ---
 
 ## Audio & Sound Design
 
 ### Audio Direction & Philosophy
 
-*Content to be added*
+* Audio will entirely original. This includes soundtracks, SFX, and voiceovers. The soundtrack will be ominous and synth-heavy, reflecting the dystopian theming of the game. The sound effects will be balanced to match the soundscape of a space station, and the voiceovers will sound appropriately futuristic and robotic.
 
 ### Audio Landscape by Game State
 
-*Content to be added*
-
+* Different states of the game will have custom tracks: 
+- Puzzles, times of day and different scenes will have different tracks, to match the mood of the current happenings of the game. 
+- Voiceovers will match the current state of the game, sounding more or less engaged depending on the mood of characters. 
 ### Sound Effects Implementation
 
-*Content to be added*
+* AudioManager Singleton
 
 ### Technologies Tested
 
