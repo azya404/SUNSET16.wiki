@@ -262,7 +262,7 @@ Game length: 4-5 days depending on alternating vs. consistent pill choices
 
 ### Technologies Tested
 
-*Content to be added*
+* Tablet bug, where the tablet wouldn’t load and save properly
 
 ---
 
@@ -342,7 +342,7 @@ Game length: 4-5 days depending on alternating vs. consistent pill choices
 
 ### Technologies Tested
 
-* Tablet bug, where the tablet wouldn’t load and save properly
+* Content to be added later * 
 
 ---
 
