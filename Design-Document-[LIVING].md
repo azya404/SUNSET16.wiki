@@ -120,7 +120,13 @@ Will you piece together the evidence and expose the truth? Or will you take your
 ### Design Philosophy: MGE Framework
 
  - Mechanics:
-The mechanics of the game involve exploring the space station, interaction with puzzles, the chatroom feature with Albert, the branching narrative, and the changing environment that reflects the change in the narrative, like the changing saturation. 
+Mechanics and choices the player will be able to make:
+A menu with a choice that results in the player progressing towards one ending or the other.
+Movement in a 2D space, walking between rooms.
+Completing various tasks/puzzles around the map, interacting with them via their own menus.
+Completing certain puzzles progresses the player towards escaping.
+Interacting with Albert via a selection-based chat system.
+
 
  - Gameplay:
 The player will go through the game and explore the spaceship to find and solve puzzles, and experience the story through interactions with Albert and trough lore entries found around the spaceship.
