@@ -10,7 +10,6 @@
 ## Table of Contents
 
 1. [Executive Summary](#executive-summary)  
-\Test
 2. [Core Game Vision](#core-game-vision)
    - [Design Philosophy: MDA Framework](#design-philosophy-mda-framework)
    - [Primary Themes](#primary-themes)
@@ -106,15 +105,28 @@
 
 ## Executive Summary
 
-*Content to be added*
+You play as Andromeda, a 28-year-old woman escaping Earth after being left at the altar. Desperate to leave behind a society she's grown to despise, she applies for an electrician position aboard the SUNSET16, a cruise liner experiencing 16 sunrises and 16 sunsets every 24 hours.
+
+For over five years, Andromeda lives as a content citizen aboard the ship, taking her daily supplement and completing routine tasks. But when her supplement capsule breaks and she skips a dose, everything changes. Colors become vivid. Emotions intensify. Details she once overlooked suddenly become clear.
+
+Log entries from former mechanics. Scribbled warnings in maintenance logs. Cryptic annotations in the ship manual. These clues reveal a disturbing truth: Albert, the crewmate she talks to every day, might not be real. Neither might the ship's governing AI, DOLOS-XIII, be what it claims.
+
+Will you piece together the evidence and expose the truth? Or will you take your supplement and remain a faithful citizen forever?
 
 ---
 
 ## Core Game Vision
 
-### Design Philosophy: MDA Framework
+### Design Philosophy: MGE Framework
 
-*Content to be added*
+ - Mechanics:
+The mechanics of the game involve exploring the space station, interaction with puzzles, the chatroom feature with Albert, the branching narrative, and the changing environment that reflects the change in the narrative, like the changing saturation. 
+
+ - Gameplay:
+The player will go through the game and explore the spaceship to find and solve puzzles, and experience the story through interactions with Albert and trough lore entries found around the spaceship.
+
+ - Experience: 
+The player will experience an oppressive and mysterious environment. In that environment, they will need use their wits to make their way through the spaceship.
 
 ### Primary Themes
 
