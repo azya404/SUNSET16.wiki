@@ -608,7 +608,7 @@ Mitigation Strategies:
 
 ### Appendix A: Team Roles & Responsibilities
 
-* [Milestone 2 Doc](https://github.com/azya404/SUNSET16/wiki/Milestone-2)
+* [Milestone 2 Doc](https://github.com/azya404/SUNSET16/wiki/Milestone-2#team-information)
 
 ### Appendix B: Development Tools & Workflow
 
