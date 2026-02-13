@@ -380,7 +380,17 @@ Game length: 4-5 days depending on alternating vs. consistent pill choices
 
 ### Location Progression Chart
 
-*Content to be added*
+```mermaid
+flowchart TD
+    A[Player's Quarters] --> B[Hallway]
+    B --> C[Task Room]
+
+    C --> D{Did player take the pill?}
+    D -- Yes --> E[Secret Task Room]
+    E --> A
+
+    D -- No --> A
+```
 *try use mermaid to create a flowchart, its a markdown supported tool and can be searched up for reference*
 
 ### Location Implementation Status
