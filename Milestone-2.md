@@ -3,7 +3,10 @@
 ---
 
 ## Quick Navigation/Table of Contents
-1. [Pitch Presentation](#pitch-presentation) 123 test
+1. [Pitch Presentation](#pitch-presentation)
+We should be able to write here?
+
+
 2. [Game Overview](#game-overview)
    - [Elevator Pitch](#elevator-pitch)
    - [Core Objective](#core-objective)
