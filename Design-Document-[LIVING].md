@@ -26,7 +26,6 @@
    - [Technologies Tested](#technologies-tested-1)
 5. [Narrative & Writing](#narrative--writing)
    - [Primary Narrative Arc](#primary-narrative-arc)
-   - [Character Writing & Voice](#character-writing--voice)
    - [Narrative Structure & Branching](#narrative-structure--branching)
    - [Technologies Tested](#technologies-tested-2)
 6. [Game Mechanics & Programming](#game-mechanics--programming)
@@ -132,19 +131,68 @@ Interacting with Albert via a selection-based chat system.
 Gameplay that will be used to achieve the above experience and aesthetic: Exploring the ship and completing regular/puzzle tasks to progress the story and discover lore (dependent on whether the Player chooses to take the pill or not). Making choices that will lead to branching paths and endings (taking the pill in the morning, first to three). Programmed day cycle based around work shifts (after each task is complete, the environment lighting changes). There’s a lack of other people (NPCs) on the ship, further cementing the isolating feeling we want on the SUNSET16. Slowly fading character (or altering the character’s contrast or saturation) if the player goes down the “bad” route of taking the pill. Limited items/objects to interact with, except for the maintenance tasks/puzzles the AI informs you to do, along with the chatroom console and other minor features. Mechanical sliding doors with lights indicating unlocked/locked. The only person you can interact with is Albert, and only through a screen/chat. DOLOS-XIII is very impersonal in his voicelines, treating the player like a data point or test subject. Music is more electronic and rhythmic. Good ending being a contrast by having warm/bright colours and more natural music (guitar). Darker music upon reaching the bad ending, with dialogue that implies the situation remains grim.
 
  - Experience: 
-The player will experience an oppressive and mysterious environment. In that environment, they will need use their wits to make their way through the spaceship.
+The player will experience an oppressive and mysterious environment. In that environment, they will need to use their wits to make their way through the spaceship.
 
-### Primary Themes
+## Primary Themes
 
-*Content to be added*
+### AI vs Reality
+Core questions: What happens when we can’t distinguish between authentic human interaction and AI simulation?
 
-### Target Audience
+In-game representations:
+* Albert appears human but is an AI manipulation
+* DOLOS-XIII represents social media algorithms
+* Emotional supplements parallel social media’s numbing effect on critical thinking
 
-*Content to be added*
+### Sub-Themes
+Misinformation & Disinformation
 
-### Inspirational References
+* Ship AI actively conceals the truth and spreads false narratives
+* Players must verify information vs blindly trusting sources
+* Parallels real-world social media information warfare
 
-*Content to be added*
+Algorithmic Manipulation
+* Albert rewards conformity (likes/positive reinforcement)
+* DOLOS-XIII punishes deviation (social pressure)
+* System designed to keep users compliant and engaged
+
+People-Pleasing & Social Pressure
+* Player feels compelled to maintain a relationship with Albert
+* Fear of disappointing the only “friend” aboard the ship
+* Mirrors social media’s pressure to maintain online presence
+
+Computer Mannerisms vs Authentic Interaction
+* Subtle hints that Albert isn’t human
+* Pattern recognition in AI responses
+* Learning to distinguish authentic vs algorithmic behaviour
+
+### Real-World Parallels
+* Chatbot Relationships: Growing emotions; dependence on AI companions
+* Echo Chambers: Algorithms creating isolated information bubbles
+* Emotions; Manipulation: platforms designed to maximize engagement over wellbeing
+* Loss of Critical Thinking: Supplements = accepting information without questioning
+
+## Target Audience
+
+Our target age demographic is for Teens (13+) to Young Adults.
+Our final age rating, however, may adjust based on psychological horror elements implemented in our final art direction.
+
+## Inspirational References
+
+Signalis
+* Influence: Space setting, psychological horror elements
+* What We’re Taking: Atmospheric tension, retro-futuristic visual style, gradual revelation of disturbing truth
+
+Mouthwashing
+* Influence: Story design, narrative pacing, gameplay integration
+* What We’re Taking: Character-driven horror, confined space tension, minimalist gameplay supporting story
+
+Among Us
+* Influence: Task-based gameplay
+* What We’re Taking: Suspicious undertones, social deception themes
+
+Portal
+* Influence: AI antagonist (DOLOS-XIII is similar to GLaDOS), puzzle design, world-building
+* What We’re Taking: Dark humour in AI dialogue, environmental storytelling, testing player compliance
 
 ---
 
@@ -171,7 +219,7 @@ The desired player experience and feelings and the design choices associated wit
 
 ### Audio Direction & Philosophy
 
-* Audio will entirely original. This includes soundtracks, SFX, and voiceovers. The soundtrack will be ominous and synth-heavy, reflecting the dystopian theming of the game. The sound effects will be balanced to match the soundscape of a space station, and the voiceovers will sound appropriately futuristic and robotic.
+* Audio will be entirely original. This includes soundtracks, SFX, and voiceovers. The soundtrack will be ominous and synth-heavy, reflecting the dystopian theming of the game. The sound effects will be balanced to match the soundscape of a space station, and the voiceovers will sound appropriately futuristic and robotic.
 
 ### Audio Landscape by Game State
 
@@ -193,13 +241,6 @@ The desired player experience and feelings and the design choices associated wit
 ### Primary Narrative Arc
 
 The game starts with a visual novel-style cutscene of the main character (Andromeda) being left alone at what was supposed to be her wedding, with a transition to where the player wakes up in their room onboard the SUNSET16. There, they’ll be prompted to take a daily capsule injection given to them by DOLOS-XIII, and then talk with Albert (a crewmate) via a console. The conversations on the console will be scripted and menu-based (as per any regular dialogue tree). On the first day, when the capsule injection is required, the player will head towards their wire task, having to complete two variants of that task (easy to medium difficulty). Once this task is done, the player will head back to their room, talk with Albert, and go to bed. The next day starts the same, with a visual-novel style cutscene that elaborates more on Andromeda’s past after being left by her former fiancé, before waking up and needing to take her daily capsule injection. However, Andromeda ends up breaking her capsule before injecting it into her body. Reasoning that skipping a dosage for one day after taking it daily for 5 years couldn’t cause any harm, she decides to hide/lie about this information to DOLOS-XIII and continue with her daily routine. However, since the player doesn’t take the pill, the player would have to complete a hard version of wires, along with a “secret” puzzle unbeknownst to DOLOS-XIII, which contributes to one of two ways to end the game. Same as before, after these tasks are complete, the player walks back to their room, talks with Albert, and sleeps. During the following three days, the player will be given a choice of whether or not to take the pill; if they do, the colours will desaturate and they will make progress towards the bad ending. If they don’t, colours will continue to re-saturate, more slight changes to the ship will occur, and the player will be given harder tasks that give them access to more of the ship. Not taking the pill will eventually give them access to an escape pod, let them refuel it, and take them back to Earth, which will be the good ending. However, if the player decides to complete more days on the pill instead of off it, the pills will tally towards a total, and once enough pills are consumed, the bad ending triggers (staying trapped and nearly lifeless on the ship).
-
-### Character Writing & Voice
-
- * Andromeda (the Player) - A 28-year-old woman who was abandoned at her wedding and now works on the SUNSET16 as an electrician. Hurt by people, she's a bit hesitant to build up relationships and mostly relies on herself. She's a critical thinker and not one to back down from a challenge, often wanting to think things through herself rather than blindly following orders. Despite her more individualistic nature, she appreciated the company of Albert during her time on the SUNSET16, being able to have at least some sort of connection with someone.
- * DOLOS-XIII (SUNSET16 AI) - The high-tech AI using the people aboard the ship to obtain data and become smarter, manipulating the people aboard the ship to learn more about how humans function and how to keep them under control. It guides the ship, taking care of all the background systems and guidance to keep the ship in orbit, among other things. It also controls which people get released from their pods to work at any given time, so it can study them. To speak to the workers on the ship and give announcements, the ship uses an intercom system that goes across the whole ship.
- * Albert (Online Co-worker) - While he is another worker aboard the ship, the player only interacts with a version of him created by DOLOS-XIII to further manipulate and study them and try to keep them under control. His personality is meant to be welcoming and friendly, yet he subtly encourages the player to continue following the orders of DOLOS-XIII. As an AI adaptation of a real person, he can also seem a bit flat or artificial, though he does a decent job of not letting that come through.
-
 
 ### Narrative Structure & Branching
 
@@ -274,19 +315,21 @@ Game length: 4-5 days depending on alternating vs. consistent pill choices
 
 #### Andromeda (Protagonist)
 
-*Content to be added*
+A 28-year-old woman who was abandoned at her wedding and now works on the SUNSET16 as an electrician. Hurt by people, she's a bit hesitant to build up relationships and mostly relies on herself. She's a critical thinker and not one to back down from a challenge, often wanting to think things through herself rather than blindly following orders. Despite her more individualistic nature, she appreciated the company of Albert during her time on the SUNSET16, being able to have at least some sort of connection with someone.
 
 #### DOLOS-XIII (AI Antagonist)
 
-*Content to be added*
+The high-tech AI uses the people aboard the ship to obtain data and become smarter, manipulating the people aboard the ship to learn more about how humans function and how to keep them under control. It guides the ship, taking care of all the background systems and guidance to keep the ship in orbit, among other things. It also controls which people get released from their pods to work at any given time, so it can study them. To speak to the workers on the ship and give announcements, the ship uses an intercom system that goes across the whole ship.
 
 #### Albert (Digital Companion - NPC)
 
-*Content to be added*
+While he is another worker aboard the ship, the player only interacts with a version of him created by DOLOS-XIII to further manipulate and study them and try to keep them under control. His personality is meant to be welcoming and friendly, yet he subtly encourages the player to continue following the orders of DOLOS-XIII. As an AI adaptation of a real person, he can also seem a bit flat or artificial, though he does a decent job of not letting that come through.
 
 ### NPC Behavior & Interaction Systems
 
-*Content to be added*
+Interaction with Albert is strictly handled within the chatroom feature (a menu pop-up).
+Interaction with DOLOS-XIII is done strictly through voice lines and text pop-ups throughout the game (with no specific interaction feature).
+Voice lines for Andromeda similarly take place throughout the game, with specific areas where she has dialogue with herself (such as in the mirror).
 
 ### Character Implementation Status
 
@@ -508,5 +551,6 @@ Game length: 4-5 days depending on alternating vs. consistent pill choices
 **Document Status:** `Living Document` Updated regularly as development progresses  
 **Last Review:** `February 12, 2026`  
 **Next Review:** Scheduled right before next major milestone  
+
 
 
