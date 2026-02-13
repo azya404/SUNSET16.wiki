@@ -263,7 +263,7 @@ Days 1 and 2 are scripted and shown as (PN) in brackets. Day 1 forces the player
 (PN) N P N → Good Ending (Day 5)
 (PN) N N → Good Ending (Day 4)
 ```
-Game length: 4-5 days depending on alternating vs. consistent pill choices
+Game length: 4-5 days, depending on alternating vs. consistent pill choices
 
 ### Technologies Tested
 
@@ -284,7 +284,7 @@ Game length: 4-5 days depending on alternating vs. consistent pill choices
 
 * Tied to the daily pill system, there are alternative wiring tasks that the player can complete
 * When on the pill, the player completes two easy-to-medium wiring tasks 
-* When off the pill, the player completes one hard-wiring task, and a secret puzzle task that contributes towards one of the endings
+* When off the pill, the player completes one hard-wiring task and a secret puzzle task that contributes towards one of the endings
 * There will be variations of easy to hard puzzle designs throughout each day to keep gameplay more engaging
 
 #### 3. Movement & Navigation System
@@ -611,8 +611,9 @@ Mitigation Strategies:
 ## Art
 What kind of artstyle did you intend to create, and is it consistent and thematically appropriate?
 * The artstyle of SUNSET16 is hand-drawn animations. This includes sprites, background, and animations. The reason we settled on hand-drawn is that it creates an atmosphere that is almost unsettling, while giving it a distinct look. Here, we drew inspiration from Signalis: we liked the slick, futuristic look and decided to go in that direction.
+
 What technologies must be tested to ensure your art fits within the game properly? Are they in the tech demo?
-* The biggest thing that we needed to add is the ability to play cutscenes. The cutscenes, which will be comicbook-esque panels, are important for the introduction, the flashbacks, and for the ending sequence. We have the ability to play cutscenes added to the tech demo. The cutscenes are not done yet, but as they are simply static images, they won't take prohibitively long to make. 
+* The biggest thing that we needed to add is the ability to play cutscenes. The cutscenes, which will be comicbook-esque panels, are important for the introduction, the flashbacks, and the ending sequence. We have the ability to play cutscenes added to the tech demo. The cutscenes are not done yet, but as they are simply static images, they won't take prohibitively long to make. 
 ## Sound
 Does your game include a soundtrack and/or sound effects?
 * Yes, SUNSET16 includes an original soundtrack and custom sound effects.
