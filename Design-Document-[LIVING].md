@@ -173,8 +173,8 @@ Computer Mannerisms vs Authentic Interaction
 
 ## Target Audience
 
-Our target age demographic is for Teens (13+) to Young Adults.
-Our final age rating, however, may adjust based on psychological horror elements implemented in our final art direction.
+* Our target age demographic is for Teens (13+) to Young Adults.
+* Our final age rating, however, may adjust based on psychological horror elements implemented in our final art direction.
 
 ## Inspirational References
 
@@ -345,49 +345,33 @@ Voice lines for Andromeda similarly take place throughout the game, with specifi
 
 ### Location Overview
 
-*Content to be added*
-
+* The space cruiser SUNSET16, a cruise liner in perpetual orbit experiencing 16 sunrises and 16 sunsets every 24 hours. 
+* Overall Atmosphere: Melancholic and cold initially, becoming more vivid and colourful if the player chooses not to take the pill. 
 ### Detailed Location Map
 
 #### 1. Personal Quarters (Starting Point)
 
-*Content to be added*
+* Purpose: Player’s living space, location of the computer where the player can access Albert’s chatroom.
+* Aesthetic: Minimalistic, futuristic, sterile
 
 #### 2. Hallways & Hub Spaces
 
-*Content to be added*
+* Purpose: Transitions between other rooms, providing time to listen to voiceovers from DOLOS-XIII
+* Aesthetic: Dreary, corporate, futuristic.
 
 #### 3. Maintenance Room
 
-*Content to be added*
+* Purpose: Location of tasks, location of lore entries
+* Aesthetics: Supplies and other necessities to maintain a space station. Dirty, cluttered, oppressive. 
 
-#### 4. Server Room
+#### 9. Hidden rooms
+* Location of higher difficulty tasks and lore entries
+* Aesthetics: Small, hidden rooms, dingy and messy. 
 
-*Content to be added*
-
-#### 5. Engine Room
-
-*Content to be added*
-
-#### 6. Navigation Room
-
-*Content to be added*
-
-#### 7. Escape Pod Room (Final Location)
-
-*Content to be added*
-
-#### 8. Lounge Area
-
-*Content to be added*
-
-#### 9. Off-Limits Section (Secret Areas)
-
-*Content to be added*
-
-#### 10. Earth (Ending Location)
-
-*Content to be added*
+### Content to be added:
+* More tasks rooms (Engine room, server rooms, navigation)
+* Escape pods (Method of escaping back to earth and winning the game)
+* Earth (Ending sequences, plays if the player receives the good ending)
 
 ### Location Progression Chart
 
@@ -396,7 +380,10 @@ Voice lines for Andromeda similarly take place throughout the game, with specifi
 
 ### Location Implementation Status
 
-*Content to be added*
+* Player’s quarters, hallways, task room and hidden room are implemented.
+* Others will be added later down the line.
+
+
 
 ---
 
@@ -476,27 +463,97 @@ Voice lines for Andromeda similarly take place throughout the game, with specifi
 
 #### 1. Scope Creep (HIGH RISK)
 
-*Content to be added*
+Challenge:
+Adding more endings and player choices can rapidly balloon into numerous scenarios requiring extensive coding, asset creation, and testing. This threatens our ability to deliver a quality game within the 4-month timeline.
+
+Impact: HIGH
+Probability: HIGH
+
+Mitigation Strategies:
+- Lock core narrative to two primary endings maximum
+- Define clear decision points early in development
+- Create a modular story system, allowing for easy expansion if time permits
+- Prioritize polish on existing content over adding new branches
+- Regular scope reviews at each milestone
 
 #### 2. Story Engagement (MEDIUM RISK, CRITICAL IMPACT)
 
-*Content to be added*
+Challenge:
+Story games aren’t “inherently fun” like action games. Success depends entirely on making players emotionally invested in the narrative. IF players don’t care about Andromeda or the mystery, the game fails regardless of technical quality.
+
+Impact: CRITICAL
+Probability: MEDIUM
+
+Mitigation Strategies:
+- Playtesting narrative beats with the target audience early
+- Strong character development for Andromeda 
+- Gradual revelation of mystery to maintain suspense
+- Emotional hook within the first 10 minutes of gameplay
+- Reference successful story games (Mouthwashing, Signalis) for pacing
 
 #### 3. Complex State Management (MEDIUM RISK)
 
-*Content to be added*
+Programming Perspective:
+- Multiple branching paths increase debugging complexity
+- State management across player choices becomes exponentially difficult
+- Integration between narrative, visual changes, and gameplay systems
+- Risk of bugs breaking immersion
+
+Narrative Perspective:
+- Managing consistency across multiple story branches
+- Avoiding plot holes or weak narrative elements
+- Balancing player freedom with coherent storytelling
+- Ensuring all endings feel satisfying
+
+Impact: MEDIUM
+Probability: MEDIUM
+
+Mitigation Strategies:
+- Thorough documentation of all story branches and variables
+- Regular team sync meetings between programming and writing
+- Automated testing for critical story paths
+- Code review process for narrative-affecting systems
+- Buffer time in the schedule for bug fixing
 
 #### 4. Git Proficiency (MEDIUM RISK)
 
-*Content to be added*
+Challenge:
+Two team members are Git beginners, and two are programmers learning branching workflows. The learning curve could slow development.
+
+Impact: MEDIUM
+Probability: MEDIUM
+
+Mitigation Strategies:
+- Lead programmer (Haasya) conducts Git workshops
+- Pair programming sessions for complex merges
+- Clear branching strategy documentation 
+- Simplified workflow for non-programmers (GitHub Desktop)
+- Regular git troubleshooting support
 
 #### 5. Timeline Pressure (MEDIUM RISK)
 
-*Content to be added*
+Challenge:
+As each day passes, we have less time to work on, develop, and bug test the systems we implement into our game. As such, timeline pressure will only increase the more work we either decide to pursue or put off.
+
+Impact: MEDIUM
+Probability: HIGH
+
+Mitigation Strategies:
+- Don’t procrastinate the development of vital gameplay systems
+- Consistently check the scope of the game
 
 #### 6. Polish Time (MEDIUM RISK)
 
-*Content to be added*
+Challenge:
+As we develop and implement more systems into the game, the more polish time to play test or debug those systems increases. 
+
+Impact: MEDIUM
+Probability: HIGH
+
+Mitigation Strategies:
+- Do thorough playtesting and debugging at critical stages, saving more time overall
+- Do consistent playtests and debugging when needed
+
 
 ---
 
@@ -524,7 +581,7 @@ Voice lines for Andromeda similarly take place throughout the game, with specifi
 
 ### Appendix A: Team Roles & Responsibilities
 
-*reference the milestone 2 doc here*
+* [Milestone 2 Doc](https://github.com/azya404/SUNSET16/wiki/Milestone-2)
 
 ### Appendix B: Development Tools & Workflow
 
