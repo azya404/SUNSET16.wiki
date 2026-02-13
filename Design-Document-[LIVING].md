@@ -80,7 +80,6 @@
     - [Recent Git Commits](#recent-git-commits-last-20)
     - [Feature Completion Estimate](#feature-completion-estimate)
 11. [Identified Risks & Mitigation](#identified-risks--mitigation)
-    - [Risk Matrix](#risk-matrix)
     - [Detailed Risk Assessment](#detailed-risk-assessment)
       - [1. Scope Creep](#1-scope-creep-high-risk)
       - [2. Story Engagement](#2-story-engagement-medium-risk-critical-impact)
@@ -455,10 +454,6 @@ Game length: 4-5 days depending on alternating vs. consistent pill choices
 ---
 
 ## Identified Risks & Mitigation
-
-### Risk Matrix
-
-*Content to be added*
 
 ### Detailed Risk Assessment
 
