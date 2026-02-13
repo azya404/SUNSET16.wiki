@@ -27,6 +27,8 @@ SUNSET16 is a psychological space thriller exploring AI manipulation through soc
 
 ### Current Milestones
 - **[Milestone 5: Tech Demo](Milestone-5)** - Due Feb 13, 2026
+  - [`LIVING` Design Document](Design-Document-%5BLIVING%5D)
+  - [`LIVING` System Architecture](System-Architecture)
 
 ### Upcoming Milestones
 - **Milestone 6: Vertical Slice** - Due Mar 4, 2026
@@ -44,4 +46,4 @@ SUNSET16 is a psychological space thriller exploring AI manipulation through soc
 
 - [GitHub Repository](https://github.com/azya404/sunset16) 
 
-Last updated: February 3, 2026
+Last updated: February 12, 2026
