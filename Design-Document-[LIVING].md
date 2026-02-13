@@ -9,7 +9,7 @@
 
 ## Table of Contents
 
-1. [Executive Summary](#executive-summary)\Test
+1. [Executive Summary](#executive-summary)\\Test
 2. [Core Game Vision](#core-game-vision)
    - [Design Philosophy: MDA Framework](#design-philosophy-mda-framework)
    - [Primary Themes](#primary-themes)
