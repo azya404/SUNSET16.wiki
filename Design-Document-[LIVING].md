@@ -442,11 +442,24 @@ Game length: 4-5 days depending on alternating vs. consistent pill choices
 
 ### Milestone Timeline
 
-*Content to be added*
+Completed Milestones:
+* Milestone 1: Team Formation - Jan 12, 2026
+* Milestone 2: Pitch and Preliminary Design - Jan 20, 2026
+* Milestone 3: Paper Prototype - Jan 30, 2026
+* Milestone 4: Design Document - Feb 2, 2026
+
+Current Milestone:
+* Milestone 5: Tech demo - Due Feb 13, 2026
+
+Upcoming Milestones:
+* Milestone 6: Vertical Slice - Due Mar 4, 2026'
+* Milestone 7: Beta - Due Mar 27, 2026
+* Milestone 8: Trailer - Due Apr 2, 2026
+* Milestone 9: Gold Release - Due Apr 12, 2026
 
 ### Current Implementation Status (as of Feb 2026)
 
-*Content to be added*
+* Tech demo complete
 
 ### Recent Git Commits (Last 20)
 
