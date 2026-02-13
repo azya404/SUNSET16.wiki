@@ -391,8 +391,7 @@ flowchart TD
 
     D -- No --> A
 ```
-*try use mermaid to create a flowchart, its a markdown supported tool and can be searched up for reference*
-
+* More rooms will be added as they are implemented
 ### Location Implementation Status
 
 * Player’s quarters, hallways, task room and hidden room are implemented.
