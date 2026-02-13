@@ -386,17 +386,17 @@ Game length: 4-5 days depending on alternating vs. consistent pill choices
 
 ```mermaid
 flowchart TD
-    A[Player's Quarters] --> B{Player made pill choice?}
-    B -- No --> A
+    A[Player's Quarters] --> B{Choose pill?}
+    B -- Take pill --> C[Hallway]
+    B -- Refuse pill --> C
 
-    B -- Yes --> C[Hallway]
     C --> D[Task Room]
 
-    D --> E{Did the player take the pill?}
-    E -- Yes --> F[Secret Task Room]
+    D --> E{Check: is pill taken?}
+    E -- True --> F[Secret Task Room]
     F --> A
 
-    E -- No --> A
+    E -- False --> A
 ```
 * More rooms will be added as they are implemented
 ### Location Implementation Status
