@@ -354,7 +354,7 @@ Game length: 4-5 days, depending on alternating vs. consistent pill choices
 
 #### 1. Personal Quarters (Starting Point)
 
-* Purpose: Player’s living space, location of the computer where the player can access Albert’s chatroom.
+* Purpose: Player’s living space, location of the computer where the player can access Albert’s chatroom, and location where the player can either consume or conceal the pill.
 * Aesthetic: Minimalistic, futuristic, sterile
 
 #### 2. Hallways & Hub Spaces
@@ -362,19 +362,17 @@ Game length: 4-5 days, depending on alternating vs. consistent pill choices
 * Purpose: Transitions between other rooms, providing time to listen to voiceovers from DOLOS-XIII
 * Aesthetic: Dreary, corporate, futuristic.
 
-#### 3. Maintenance Room
+#### 3. Maintenance Rooms (boiler room, navigation room, infirmary)
 
-* Purpose: Location of tasks, location of lore entries
-* Aesthetics: Supplies and other necessities to maintain a space station. Dirty, cluttered, oppressive. 
+* Purpose: Location of tasks
+* Aesthetics: Supplies and other necessities to maintain a space station. Dirty, cluttered, oppressive for some spaces, while tech-heavy, sterile, and clean for others. 
 
-#### 9. Hidden rooms
+#### 9. Hidden Rooms (laboratory, server room, crematorium)
 * Location of higher difficulty tasks and lore entries
-* Aesthetics: Small, hidden rooms, dingy and messy. 
+* Aesthetics: Small and hidden for some rooms, while bleak or mysterious for other unauthorized areas. 
 
 ### Content to be added:
-* More tasks rooms (Engine room, server rooms, navigation)
-* Escape pods (Method of escaping back to earth and winning the game)
-* Earth (Ending sequences, plays if the player receives the good ending)
+* Every location has been added
 
 ### Location Progression Chart
 
