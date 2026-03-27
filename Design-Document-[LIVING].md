@@ -639,7 +639,8 @@ Does your game have NPCs/what technology is needed for them?
 
 ## Document History
 
-* Updated doc to match Tech demo - Feb 12th
+* Updated doc to match Tech Demo - Feb 12th
+* Updated doc to match Beta Release - Mar 27th
 
 ---
 
