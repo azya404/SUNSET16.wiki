@@ -333,8 +333,7 @@ Game length: 4-5 days, depending on alternating vs. consistent pill choices
 
 ### Character Implementation Status
 
-* Andromeda can be controlled by the player with WASD movement
-* The systems in which the chatroom feature with Albert is implemented in-game with menu pop-ups, which also double as the feature for DOLOS-XIII voice lines
+* All characters and their functionality have been implemented into the game
 
 ### Technologies Tested
 
