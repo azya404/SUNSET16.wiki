@@ -122,16 +122,16 @@ Will you piece together the evidence and expose the truth? Or will you take your
 Mechanics and choices the player will be able to make:
 A menu with a choice that results in the player progressing towards one ending or the other.
 Movement in a 2D space, walking between rooms.
-Completing various tasks/puzzles around the map, interacting with them via their own menus.
+Complete puzzles of increasing difficulty, scattered around the amp
 Completing certain puzzles progresses the player towards escaping.
 Interacting with Albert via a selection-based chat system.
 
  
  - Gameplay:
-Gameplay that will be used to achieve the above experience and aesthetic: Exploring the ship and completing regular/puzzle tasks to progress the story and discover lore (dependent on whether the Player chooses to take the pill or not). Making choices that will lead to branching paths and endings (taking the pill in the morning, first to three). Programmed day cycle based around work shifts (after each task is complete, the environment lighting changes). There’s a lack of other people (NPCs) on the ship, further cementing the isolating feeling we want on the SUNSET16. Slowly fading character (or altering the character’s contrast or saturation) if the player goes down the “bad” route of taking the pill. Limited items/objects to interact with, except for the maintenance tasks/puzzles the AI informs you to do, along with the chatroom console and other minor features. Mechanical sliding doors with lights indicating unlocked/locked. The only person you can interact with is Albert, and only through a screen/chat. DOLOS-XIII is very impersonal in his voicelines, treating the player like a data point or test subject. Music is more electronic and rhythmic. Good ending being a contrast by having warm/bright colours and more natural music (guitar). Darker music upon reaching the bad ending, with dialogue that implies the situation remains grim.
+SUNSET16’s gameplay  revolves around exploring the ship and completing puzzles to progress the story, and talking with Albert in the bedroom. Every morning, the player will make a choice on whether or not they should take a pill provided by DOLOS, and that decision will affect the world around them. The puzzle tasks are a wire grid, requiring the player to connect similarly coloured nodes to each other. The Interactions with Albert are a dialogue tree, letting the player choose which options to talk about. The game culminates with the player either submitting to DOLOS and staying on the ship, or defying DOLOS and escaping back down to earth. 
 
  - Experience: 
-The player will experience an oppressive and mysterious environment. In that environment, they will need to use their wits to make their way through the spaceship.
+The synthetic music, dark ark, and narrative elements work together to make a dark, foreboding and oppressive atmosphere. The player should feel like they are walking around a decrepit space station: it should feel as far removed from nature as possible. 
 
 ## Primary Themes
 
@@ -160,11 +160,6 @@ People-Pleasing & Social Pressure
 * Fear of disappointing the only “friend” aboard the ship
 * Mirrors social media’s pressure to maintain online presence
 
-Computer Mannerisms vs Authentic Interaction
-* Subtle hints that Albert isn’t human
-* Pattern recognition in AI responses
-* Learning to distinguish authentic vs algorithmic behaviour
-
 ### Real-World Parallels
 * Chatbot Relationships: Growing emotions; dependence on AI companions
 * Echo Chambers: Algorithms creating isolated information bubbles
@@ -174,7 +169,6 @@ Computer Mannerisms vs Authentic Interaction
 ## Target Audience
 
 * Our target age demographic is for Teens (13+) to Young Adults.
-* Our final age rating, however, may adjust based on psychological horror elements implemented in our final art direction.
 
 ## Inspirational References
 
@@ -208,11 +202,10 @@ The desired player experience and feelings and the design choices associated wit
 
 ### Asset Implementation Status
 
-* Several assets have been created, along with sample cutscenes, but not implemented. Placeholder assets are in the tech demo, and will be added in the future
+* Every asset is in place. The game has a full spaceship to explore (including several task rooms), cutscenes, and full credits. 
 
 ### Technologies Tested
 
-* Saturation bug, where saturation wouldn’t update on some new saves
 ---
 
 ## Audio & Sound Design
@@ -224,7 +217,7 @@ The desired player experience and feelings and the design choices associated wit
 ### Audio Landscape by Game State
 
 * Different states of the game will have custom tracks: 
-- Puzzles, times of day and different scenes will have different tracks, to match the mood of the current happenings of the game. 
+- Puzzles nand different scenes will have different tracks, to match the mood of the current happenings of the game. 
 - Voiceovers will match the current state of the game, sounding more or less engaged depending on the mood of characters. 
 ### Sound Effects Implementation
 
@@ -662,6 +655,5 @@ Does your game have NPCs/what technology is needed for them?
 **Document Status:** `Living Document` Updated regularly as development progresses  
 **Last Review:** `February 12, 2026`  
 **Next Review:** Scheduled right before next major milestone  
-
 
 
