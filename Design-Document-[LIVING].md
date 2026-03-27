@@ -388,11 +388,10 @@ flowchart TD
 
     E -- False --> A
 ```
-* More rooms will be added as they are implemented
+
 ### Location Implementation Status
 
-* Player’s quarters, hallways, task room and hidden room are implemented.
-* Others will be added later down the line.
+* All rooms have been implemented into the game
 
 
 
