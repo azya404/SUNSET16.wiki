@@ -607,12 +607,12 @@ What technologies must be tested to ensure your art fits within the game properl
 * The biggest thing that we needed to add is the ability to play cutscenes. The cutscenes, which will be comicbook-esque panels, are important for the introduction, the flashbacks, and the ending sequence. We have the ability to play cutscenes added to the tech demo. The cutscenes are not done yet, but as they are simply static images, they won't take prohibitively long to make. 
 ## Sound
 Does your game include a soundtrack and/or sound effects?
-* Yes, SUNSET16 includes an original soundtrack and custom sound effects.
+* Yes, SUNSET16 includes original soundtracks and custom sound effects.
 What technologies must be tested to ensure your sound works properly within the game? Are they in the tech demo?
 * We have the AudioManager singleton, which is responsible for controlling audio. This will be the primary controller for all sounds in the game
 ## Writing/Narration
 What is the narrative and how is it evoked (ex. through writing, atmosphere, characters, setting, etc.)?
-* The story (described in detail above) will be told through the use of flashback cutscenes, voice lines from DOLOS-XIII, and log entries found around the map. We have the ability to play cutscenes, do voice lines, and we have the ability to bring up tablets to interrupt gameplay, allowing for log entries to be read.
+* The story (described in detail above) will be told through the use of flashback cutscenes, voice lines from DOLOS-XIII, the chatroom with Albert, and log entries that are unlocked from either talking with Albert or completing puzzles in hidden rooms. Lore entries can be read from within the Albert terminal.
 ## Programming
 What core mechanics must be implemented (ex. player movement, puzzle logic, etc.) in the game?
 * The core mechanics are walking around, interacting with objects, and interacting through menus. This includes Albert and puzzles. The puzzles are done, and we can pull up menus and interact with them. The branching narrative has also been implemented. 
