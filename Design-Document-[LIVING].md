@@ -212,13 +212,13 @@ The desired player experience and feelings and the design choices associated wit
 
 ### Audio Direction & Philosophy
 
-* Audio will be entirely original. This includes soundtracks, SFX, and voiceovers. The soundtrack will be ominous and synth-heavy, reflecting the dystopian theming of the game. The sound effects will be balanced to match the soundscape of a space station, and the voiceovers will sound appropriately futuristic and robotic.
+* Audio will be entirely original. This includes soundtracks, SFX, and voiceovers. The soundtrack will be ominous and synth-heavy, reflecting the game's dystopian theme. The sound effects will be balanced to match the soundscape of a space station, and the voiceovers will sound appropriately futuristic and robotic.
 
 ### Audio Landscape by Game State
 
 * Different states of the game will have custom tracks: 
-- Puzzles and different scenes will have different tracks, to match the mood of the current happenings of the game. 
-- Voiceovers will match the current state of the game, sounding more or less engaged depending on the mood of characters. 
+* Puzzles and different scenes will have different tracks to match the mood of the current happenings of the game. 
+* Voiceovers will match the current state of the game, sounding more or less engaged depending on the mood of characters. 
 ### Sound Effects Implementation
 
 * AudioManager Singleton
