@@ -23,7 +23,6 @@
    - [Audio Direction & Philosophy](#audio-direction--philosophy)
    - [Audio Landscape by Game State](#audio-landscape-by-game-state)
    - [Sound Effects Implementation](#sound-effects-implementation)
-   - [Technologies Tested](#technologies-tested-1)
 5. [Narrative & Writing](#narrative--writing)
    - [Primary Narrative Arc](#primary-narrative-arc)
    - [Narrative Structure & Branching](#narrative-structure--branching)
@@ -35,8 +34,7 @@
      - [3. Movement & Navigation System](#3-movement--navigation-system)
      - [4. Interaction & Dialogue System](#4-interaction--dialogue-system)
      - [5. Lore Collection](#5-lore-collection)
-     - [6. Save & Persistence System](#6-save--persistence-system)
-     - [7. UI & Feedback Systems](#7-ui--feedback-systems)
+     - [6. UI & Feedback Systems](#7-ui--feedback-systems)
    - [Programming Architecture Overview](#programming-architecture-overview)
    - [Technologies Implemented & Tested](#technologies-implemented--tested)
 7. [Characters & NPCs](#characters--npcs)
@@ -223,10 +221,6 @@ The desired player experience and feelings and the design choices associated wit
 
 * AudioManager Singleton
 
-### Technologies Tested
-
-*Content to be added*
-
 ---
 
 ## Narrative & Writing
@@ -280,7 +274,7 @@ Game length: 4-5 days, depending on alternating vs. consistent pill choices
 
 #### 3. Movement & Navigation System
 
-* The player will move with 8-directional WASD movement, including a sprint feature by holding Shift 
+* The player will move with 4-directional WASD movement, including a sprint feature by holding Shift 
 * The map will be small and contained, preventing the player from getting lost and making it easy to navigate. 
 
 #### 4. Interaction & Dialogue System
@@ -291,11 +285,7 @@ Game length: 4-5 days, depending on alternating vs. consistent pill choices
 #### 5. Lore Collection
 * Player will collect log entries while completing tasks around the ship, giving backstory and information on the history of the SUNSET16
 
-#### 6. Save & Persistence System
-* The game can be saved and reloaded
-* Saving and reloading will keep settings and player data intact
-
-#### 7. UI & Feedback Systems
+#### 6. UI & Feedback Systems
 * The majority of UI that the player interacts with are buttons for core system features
 * The UI will react to player input. Buttons will react to clicks and play noises, ensuring the player has a smooth experience in menus
 
@@ -334,10 +324,6 @@ Game length: 4-5 days, depending on alternating vs. consistent pill choices
 ### Character Implementation Status
 
 * All characters and their functionality have been implemented into the game
-
-### Technologies Tested
-
-* Content to be added later * 
 
 ---
 
@@ -468,10 +454,6 @@ Upcoming Milestones:
 * Vertical Slice complete
 * Beta complete
 * Gold complete
-
-### Recent Git Commits (Last 20)
-
-*Content to be added by haasya*
 
 ### Feature Completion Estimate
 
