@@ -1,7 +1,7 @@
 # Design Document [LIVING]
 
-**Version:** `0.0` (update to 1.0 after you guys are done adding in content)  
-**Last Updated:** February 12, 2026  
+**Version:** `4.0`   
+**Last Updated:** April 10, 2026  
 **Status:** `Active Development`  
 **Studio:** `SuperNova Studios`  
 
@@ -106,7 +106,7 @@
 
 You play as Andromeda, a 28-year-old woman escaping Earth after being left at the altar. Desperate to leave behind a society she's grown to despise, she applies for an electrician position aboard the SUNSET16, a cruise liner experiencing 16 sunrises and 16 sunsets every 24 hours.
 
-For over five years, Andromeda lives as a content citizen aboard the ship, taking her daily supplement and completing routine tasks. But when her supplement capsule breaks and she skips a dose, everything changes. Colors become vivid. Emotions intensify. Details she once overlooked suddenly become clear.
+For over five years, Andromeda has lived as a content citizen aboard the ship, taking her daily supplement and completing routine tasks. But when her supplement capsule breaks and she skips a dose, everything changes. Colours become vivid. Emotions intensify. Details she once overlooked suddenly become clear.
 
 Log entries from former mechanics. Scribbled warnings in maintenance logs. Cryptic annotations in the ship manual. These clues reveal a disturbing truth: Albert, the crewmate she talks to every day, might not be real. Neither might the ship's governing AI, DOLOS-XIII, be what it claims.
 
@@ -128,7 +128,7 @@ Interacting with Albert via a selection-based chat system.
 
  
  - Gameplay:
-SUNSET16’s gameplay  revolves around exploring the ship and completing puzzles to progress the story, and talking with Albert in the bedroom. Every morning, the player will make a choice on whether or not they should take a pill provided by DOLOS, and that decision will affect the world around them. The puzzle tasks are a wire grid, requiring the player to connect similarly coloured nodes to each other. The Interactions with Albert are a dialogue tree, letting the player choose which options to talk about. The game culminates with the player either submitting to DOLOS and staying on the ship, or defying DOLOS and escaping back down to earth. 
+SUNSET16’s gameplay revolves around exploring the ship and completing puzzles to progress the story, and talking with Albert in the bedroom. Every morning, the player will make a choice on whether or not they should take a pill provided by DOLOS, and that decision will affect the world around them. The puzzle tasks are a wire grid, requiring the player to connect similarly coloured nodes to each other. The Interactions with Albert are a dialogue tree, letting the player choose which options to talk about. The game culminates with the player either submitting to DOLOS and staying on the ship, or defying DOLOS and escaping back down to earth. 
 
  - Experience: 
 The synthetic music, dark ark, and narrative elements work together to make a dark, foreboding and oppressive atmosphere. The player should feel like they are walking around a decrepit space station: it should feel as far removed from nature as possible. 
@@ -217,7 +217,7 @@ The desired player experience and feelings and the design choices associated wit
 ### Audio Landscape by Game State
 
 * Different states of the game will have custom tracks: 
-- Puzzles nand different scenes will have different tracks, to match the mood of the current happenings of the game. 
+- Puzzles and different scenes will have different tracks, to match the mood of the current happenings of the game. 
 - Voiceovers will match the current state of the game, sounding more or less engaged depending on the mood of characters. 
 ### Sound Effects Implementation
 
@@ -280,7 +280,7 @@ Game length: 4-5 days, depending on alternating vs. consistent pill choices
 
 #### 3. Movement & Navigation System
 
-* The player will move with 8-directional WASD movement. 
+* The player will move with 8-directional WASD movement, including a sprint feature by holding Shift 
 * The map will be small and contained, preventing the player from getting lost and making it easy to navigate. 
 
 #### 4. Interaction & Dialogue System
@@ -454,15 +454,15 @@ Completed Milestones:
 * Milestone 5: Tech Demo - Due Feb 13, 2026
 * Milestone 6: Vertical Slice - Due Mar 4, 2026
 * Milestone 7: Beta - Due Mar 27, 2026
+* Milestone 8: Trailer - Due Apr 2, 2026
 
 Current Milestone:
-* Milestone 7: Beta - Due Mar 27, 2026
-
-Upcoming Milestones:
-* Milestone 8: Trailer - Due Apr 2, 2026
 * Milestone 9: Gold Release - Due Apr 12, 2026
 
-### Current Implementation Status (as of Feb 2026)
+Upcoming Milestones:
+* Milestone 9: Gold Release - Due Apr 12, 2026
+
+### Current Implementation Status (as of Apr 2026)
 
 * Tech Demo complete
 * Vertical Slice complete
@@ -599,7 +599,7 @@ Mitigation Strategies:
 ---
 # Milestone 5 requirements
 ## Art
-What kind of artstyle did you intend to create, and is it consistent and thematically appropriate?
+What kind of art style did you intend to create, and is it consistent and thematically appropriate?
 * The artstyle of SUNSET16 is hand-drawn animations. This includes sprites, background, and animations. The reason we settled on hand-drawn is that it creates an atmosphere that is almost unsettling, while giving it a distinct look. Here, we drew inspiration from Signalis: we liked the slick, futuristic look and decided to go in that direction.
 
 What technologies must be tested to ensure your art fits within the game properly? Are they in the tech demo?
@@ -640,6 +640,7 @@ Does your game have NPCs/what technology is needed for them?
 
 * Updated doc to match Tech Demo - Feb 12th
 * Updated doc to match Beta Release - Mar 27th
+* Updated doc to match Gold Release - Apr 10th
 
 ---
 
@@ -651,7 +652,7 @@ Does your game have NPCs/what technology is needed for them?
 ---
 
 **Document Status:** `Living Document` Updated regularly as development progresses  
-**Last Review:** `February 12, 2026`  
-**Next Review:** Scheduled right before next major milestone  
+**Last Review:** `April 10, 2026`  
+**Next Review:** Scheduled right before the next major milestone  
 
 
