@@ -467,6 +467,7 @@ Upcoming Milestones:
 * Tech Demo complete
 * Vertical Slice complete
 * Beta complete
+* Gold complete
 
 ### Recent Git Commits (Last 20)
 
