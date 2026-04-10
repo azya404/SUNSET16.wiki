@@ -62,7 +62,6 @@
     - [Milestone Timeline](#milestone-timeline)
     - [Current Implementation Status](#current-implementation-status-as-of-feb-2026)
     - [Recent Git Commits](#recent-git-commits-last-20)
-    - [Feature Completion Estimate](#feature-completion-estimate)
 10. [Identified Risks & Mitigation](#identified-risks--mitigation)
     - [Detailed Risk Assessment](#detailed-risk-assessment)
       - [1. Scope Creep](#1-scope-creep-high-risk)
@@ -377,10 +376,6 @@ Upcoming Milestones:
 * Vertical Slice complete
 * Beta complete
 * Gold complete
-
-### Feature Completion Estimate
-
-*Content to be added by haasya*
 
 ---
 
