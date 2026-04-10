@@ -35,8 +35,6 @@
      - [4. Interaction & Dialogue System](#4-interaction--dialogue-system)
      - [5. Lore Collection](#5-lore-collection)
      - [6. UI & Feedback Systems](#7-ui--feedback-systems)
-   - [Programming Architecture Overview](#programming-architecture-overview)
-   - [Technologies Implemented & Tested](#technologies-implemented--tested)
 7. [Characters & NPCs](#characters--npcs)
    - [Character Roster](#character-roster)
      - [Andromeda (Protagonist)](#andromeda-protagonist)
@@ -60,24 +58,12 @@
      - [10. Earth](#10-earth-ending-location)
    - [Location Progression Chart](#location-progression-chart)
    - [Location Implementation Status](#location-implementation-status)
-9. [Systems Architecture](#systems-architecture)
-   - [Architecture Overview](#architecture-overview-diagram)
-   - [Core Systems Summary](#core-systems-summary)
-     - [SaveManager](#savemanager-persistence-layer)
-     - [GameManager](#gamemanager-game-state--flow)
-     - [DialogueManager](#dialoguemanager-npc-interaction)
-     - [PuzzleManager](#puzzlemanager-mechanic-logic)
-     - [PlayerController](#playercontroller-input--movement)
-     - [UIManager](#uimanager-canvas--menus)
-     - [AudioManager](#audiomanager-sound-playback--music)
-   - [Data Structures & Serialization](#data-structures--serialization)
-   - [Technology Stack](#technology-stack)
-10. [Development Status](#development-status)
+9. [Development Status](#development-status)
     - [Milestone Timeline](#milestone-timeline)
     - [Current Implementation Status](#current-implementation-status-as-of-feb-2026)
     - [Recent Git Commits](#recent-git-commits-last-20)
     - [Feature Completion Estimate](#feature-completion-estimate)
-11. [Identified Risks & Mitigation](#identified-risks--mitigation)
+10. [Identified Risks & Mitigation](#identified-risks--mitigation)
     - [Detailed Risk Assessment](#detailed-risk-assessment)
       - [1. Scope Creep](#1-scope-creep-high-risk)
       - [2. Story Engagement](#2-story-engagement-medium-risk-critical-impact)
@@ -85,18 +71,13 @@
       - [4. Git Proficiency](#4-git-proficiency-medium-risk)
       - [5. Timeline Pressure](#5-timeline-pressure-medium-risk)
       - [6. Polish Time](#6-polish-time-medium-risk)
-12. [Technical Requirements & Testing](#technical-requirements--testing)
-    - [Technology Requirements](#technology-requirements)
-    - [Asset Requirements](#asset-requirements)
-    - [Testing Protocol](#testing-protocol)
-    - [Evaluation Against Design Criteria](#evaluation-against-design-criteria)
-14. [Milestone 5 requirements](#milestone-5-requirements)
-13. [Appendices](#appendices)
+11. [Milestone 5 requirements](#milestone-5-requirements)
+12. [Appendices](#appendices)
     - [Appendix A: Team Roles & Responsibilities](#appendix-a-team-roles--responsibilities)
     - [Appendix B: Development Tools & Workflow](#appendix-b-development-tools--workflow)
     - [Appendix C: Git Workflow Summary](#appendix-c-git-workflow-summary)
-14. [Document History](#document-history)
-15. [Quick Reference Links](#quick-reference-links)
+13. [Document History](#document-history)
+14. [Quick Reference Links](#quick-reference-links)
 
 ---
 
@@ -252,8 +233,6 @@ Days 1 and 2 are scripted and shown as (PN) in brackets. Day 1 forces the player
 ```
 Game length: 4-5 days, depending on alternating vs. consistent pill choices
 
-### Technologies Tested
-
 ---
 
 ## Game Mechanics & Programming
@@ -288,14 +267,6 @@ Game length: 4-5 days, depending on alternating vs. consistent pill choices
 #### 6. UI & Feedback Systems
 * The majority of UI that the player interacts with are buttons for core system features
 * The UI will react to player input. Buttons will react to clicks and play noises, ensuring the player has a smooth experience in menus
-
-### Programming Architecture Overview
-
-*Content to be added by haasya*
-
-### Technologies Implemented & Tested
-
-*Content to be added by haasya*
 
 ---
 
@@ -377,54 +348,6 @@ flowchart TD
 ### Location Implementation Status
 
 * All rooms have been implemented into the game
-
-
-
----
-
-## Systems Architecture
-
-### Architecture Overview Diagram
-
-*Content to be added by haasya*
-
-### Core Systems Summary
-
-#### SaveManager (Persistence Layer)
-
-*Content to be added by haasya*
-
-#### GameManager (Game State & Flow)
-
-*Content to be added by haasya*
-
-#### DialogueManager (NPC Interaction)
-
-*Content to be added by haasya*
-
-#### PuzzleManager (Mechanic Logic)
-
-*Content to be added by haasya*
-
-#### PlayerController (Input & Movement)
-
-*Content to be added by haasya*
-
-#### UIManager (Canvas & Menus)
-
-*Content to be added by haasya*
-
-#### AudioManager (Sound Playback & Music)
-
-*Content to be added by haasya*
-
-### Data Structures & Serialization
-
-*Content to be added by haasya*
-
-### Technology Stack
-
-*Content to be added by haasya*
 
 ---
 
@@ -557,27 +480,6 @@ Probability: HIGH
 Mitigation Strategies:
 - Do thorough playtesting and debugging at critical stages, saving more time overall
 - Do consistent playtests and debugging when needed
-
-
----
-
-## Technical Requirements & Testing
-
-### Technology Requirements
-
-*Content to be added by haasya*
-
-### Asset Requirements
-
-*Content to be added by haasya*
-
-### Testing Protocol
-
-*Content to be added by haasya*
-
-### Evaluation Against Design Criteria
-
-*Content to be added by haasya*
 
 ---
 # Milestone 5 requirements
