@@ -328,8 +328,8 @@ Game length: 4-5 days, depending on alternating vs. consistent pill choices
 ### NPC Behavior & Interaction Systems
 
 * Interaction with Albert is strictly handled within the chatroom feature (a menu pop-up).
-* Interaction with DOLOS-XIII is done strictly through voice lines and text pop-ups throughout the game (with no specific interaction feature).
-* Voice lines for Andromeda similarly take place throughout the game, with specific areas where she has dialogue with herself (such as in the mirror).
+* Interaction with DOLOS-XIII is done strictly through voice lines throughout the game and the chatroom feature on the final day, depending on the ending (with no specific interaction feature).
+* Barks for Andromeda similarly take place throughout the game, with specific areas where she has dialogue with herself to guide the player on what to do.
 
 ### Character Implementation Status
 
