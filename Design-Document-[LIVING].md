@@ -48,14 +48,8 @@
    - [Detailed Location Map](#detailed-location-map)
      - [1. Personal Quarters](#1-personal-quarters-starting-point)
      - [2. Hallways & Hub Spaces](#2-hallways--hub-spaces)
-     - [3. Maintenance Room](#3-maintenance-room)
-     - [4. Server Room](#4-server-room)
-     - [5. Engine Room](#5-engine-room)
-     - [6. Navigation Room](#6-navigation-room)
-     - [7. Escape Pod Room](#7-escape-pod-room-final-location)
-     - [8. Lounge Area](#8-lounge-area)
-     - [9. Off-Limits Section](#9-off-limits-section-secret-areas)
-     - [10. Earth](#10-earth-ending-location)
+     - [3. Maintenance Rooms](#3-maintenance-room)
+     - [4. Hidden Rooms](#4-server-room)
    - [Location Progression Chart](#location-progression-chart)
    - [Location Implementation Status](#location-implementation-status)
 9. [Development Status](#development-status)
@@ -320,7 +314,7 @@ Game length: 4-5 days, depending on alternating vs. consistent pill choices
 * Purpose: Location of tasks
 * Aesthetics: Supplies and other necessities to maintain a space station. Dirty, cluttered, oppressive for some spaces, while tech-heavy, sterile, and clean for others. 
 
-#### 9. Hidden Rooms (laboratory, server room, crematorium)
+#### 4. Hidden Rooms (laboratory, server room, crematorium)
 * Location of higher difficulty tasks and lore entries
 * Aesthetics: Small and hidden for some rooms, while bleak or mysterious for other unauthorized areas. 
 
